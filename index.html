@@ -494,6 +494,9 @@ h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!impor
   .mainnav{display:none}
   .tile svg{display:none}
 }
+
+/* Phones: show everything right away, no fade-in on scroll */
+@media (max-width: 899px){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -784,7 +787,7 @@ h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!impor
   document.getElementById('news').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('news-note'),v=document.getElementById('email').value.trim();n.hidden=false;n.textContent=v?'Cheers! (Draft site: signup is not connected yet, so nothing was saved.)':'Please add your email.';});
   var els=document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:0,rootMargin:'0px 0px 15% 0px'});
   els.forEach(function(e){io.observe(e)});
 })();
 </script>
