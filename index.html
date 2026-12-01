@@ -380,6 +380,120 @@ h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!impor
 .ourpick .price{margin-left:auto;font:700 13px/1 var(--text)}
 .finder .q{margin-top:22px}
 @media (max-width: 520px){.facts div{grid-template-columns:1fr;gap:2px}}
+
+/* ===== Phone layout (v8): compact, one idea per screen, fewer and smaller photos ===== */
+@media (max-width: 760px){
+  :root{--hh:56px}
+  body{font-size:16px}
+  .promo{font-size:12px}
+  .promo a{padding-block:7px;line-height:1.3}
+  .bar{height:56px}
+  .badge-logo{width:auto;height:56px;padding:0;border-radius:0;box-shadow:none;background:none;align-self:center;align-items:center}
+  .badge-logo img{height:44px}
+  .bar-right .btn{min-height:36px;padding:0 12px;font-size:11px;letter-spacing:.8px}
+  .wrap{padding-left:max(18px, env(safe-area-inset-left,0px));padding-right:max(18px, env(safe-area-inset-right,0px))}
+
+  /* Opening: text only, centered */
+  .hero-art{display:none!important}
+  .hero{min-height:0!important}
+  .hero-grid{padding-block:40px 36px!important;text-align:center;gap:0!important}
+  .hero .eyebrow{display:block!important;font-size:11px;letter-spacing:1.4px}
+  .hero h1{font-size:clamp(54px, 17vw, 72px)!important;margin-top:14px}
+  .hero .lead{font-size:17px!important;margin:16px auto 0;max-width:22em}
+  .hero .btns{justify-content:center;margin-top:24px!important;flex-direction:column;align-items:stretch;gap:10px!important}
+  .hero .btns .btn{min-height:48px!important;font-size:13px!important;padding:0 18px!important}
+  .strip span{font-size:17px;padding-block:10px}
+
+  /* Section rhythm */
+  .sec,.statement,.holiday,.news{padding-block:44px!important}
+  .sec-head{margin-bottom:18px}
+  .sec-head h2,.finder h2,.news h2,.stack-copy h2,.holiday h2,.maker h2{font-size:clamp(30px, 9vw, 38px)!important}
+  .statement h2{font-size:clamp(30px, 9vw, 38px)!important}
+  .sec-head p,.stack-copy p,.maker p.bio{font-size:16px}
+
+  /* Where to start: compact rows with a small square photo */
+  .start{grid-template-columns:1fr;gap:12px}
+  .scard{display:grid;grid-template-columns:112px 1fr;align-items:stretch}
+  .scard .ph{height:auto!important;min-height:128px;aspect-ratio:auto}
+  .scard .tag{left:6px;top:6px;font-size:9px;padding:5px 6px}
+  .scard .body{padding:12px 14px;gap:4px}
+  .scard h3{font-size:21px!important}
+  .scard p{font-size:14px;line-height:1.4}
+  .scard .more{margin-top:4px;font-size:11px}
+
+  /* Workshops */
+  .stack-grid{gap:26px}
+  .stack-copy{order:-1}
+  .stack-copy ul{display:none}
+  .stack-copy .btn{margin-top:16px}
+  .band{min-height:52px!important;padding:8px 16px!important}
+  .band h3{font-size:20px!important}
+  .band svg{width:30px!important;height:30px!important}
+  .band p{display:none}
+
+  /* Photo row: a swipeable strip instead of a tall grid */
+  .vibes{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:22px -18px 0;padding:6px 18px 14px;scrollbar-width:none}
+  .vibes::-webkit-scrollbar{display:none}
+  .vibes figure{flex:0 0 62%;scroll-snap-align:center;transform:none!important}
+  .vibes img{height:170px!important}
+  .statement .sides{gap:6px 16px;margin-top:16px;font-size:11px}
+
+  /* Holiday: compact cards */
+  .holiday .sub{font-size:15px}
+  .scallops{grid-template-columns:1fr;gap:16px;margin-top:20px}
+  .scallop{padding:22px 18px 18px!important;margin-top:24px}
+  .scallop svg{display:none}
+  .scallop h3{font-size:24px!important;margin-top:10px}
+  .scallop p{font-size:15px}
+  .scallop .row{margin-top:12px;padding-top:10px;font-size:12px}
+  .scallop .btn{margin-top:12px;width:100%}
+
+  /* Winemaker: smaller photo after the text */
+  .maker .sprig{display:none}
+  .maker-grid{gap:24px}
+  .maker .nums{gap:22px;margin-top:18px}
+  .maker .nums b{font-size:44px!important}
+  .trail{gap:6px;margin-top:16px}
+  .trail span{font-size:11px;padding:5px 8px}
+  .maker .btn{margin-top:20px}
+  .polaroid{max-width:230px!important;padding:8px 8px 34px!important}
+  .polaroid .cap{font-size:17px;bottom:10px}
+
+  /* Tours: short tiles */
+  .tours{grid-template-columns:1fr;gap:12px}
+  .tile{height:auto!important;min-height:132px!important;padding:16px 18px}
+  .tile svg{opacity:.45}
+  .tile h3{font-size:26px!important;margin-top:4px}
+  .tile p{font-size:14px}
+  .tile .in::after{margin-top:8px}
+
+  /* Find your bottle */
+  .finder .q{margin:16px 0 8px}
+  .chip{min-height:40px;padding:0 12px;font-size:12px}
+  .result{padding:20px 18px!important}
+  .result h3{font-size:26px!important}
+  .result #p-d{font-size:15px}
+  .result svg{width:90px;height:90px}
+  .facts div{grid-template-columns:96px 1fr!important;gap:8px!important}
+  .facts dd{font-size:14px}
+
+  /* Contact + footer */
+  .say-hi{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .say-hi .btn{padding:0 10px;font-size:12px}
+  .news form{flex-direction:column;align-items:stretch}
+  .news input{width:100%}
+  footer{padding-block:40px 32px}
+  .foot{grid-template-columns:1fr 1fr;gap:24px}
+  .foot > div:first-child{grid-column:1 / -1}
+  .foot img{width:140px}
+}
+
+@media (max-width: 760px){
+  .bar{grid-template-columns:auto 1fr auto!important;column-gap:12px}
+  .badge-logo{justify-self:start}
+  .mainnav{display:none}
+  .tile svg{display:none}
+}
 </style>
 </head>
 <body>
