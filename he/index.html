@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>sip&amp;tell | סדנאות יין, סיורים וייעוץ יין אישי</title>
-<meta name="description" content="סדנאות יין לצוותים ולחגיגות, סיורי יקבים בישראל וייעוץ יין אישי מיינאית מנוסה. לגום. לספר. לחזור.">
+<meta name="description" content="סדנאות יין לצוותים ולחגיגות, סיורי יקבים בישראל וייעוץ יין אישי מיינאית מנוסה. Sip. Tell. Repeat.">
 <link rel="alternate" hreflang="en" href="https://sip-tell.com/">
 <link rel="alternate" hreflang="he" href="https://sip-tell.com/he/">
 <link rel="icon" type="image/png" href="../favicon.png">
@@ -513,7 +513,8 @@ h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!impor
 body{font-family:var(--text);font-size:18px}
 *{letter-spacing:0!important}
 h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:none!important;font-weight:400!important;line-height:1.15!important}
-.hero h1{font-family:'Suez One', serif!important;font-size:min(104px, 8vw, 12.5svh)!important;line-height:1.05!important}
+.hero h1{font-family:'Shrikhand', serif!important;text-transform:uppercase!important;text-align:right}
+@media (max-width:760px){.hero h1{text-align:center}}
 .statement h2 em{font-family:'Suez One', serif!important}
 .eyebrow,.btn,.chip,.drive,.tag,.pill,.label,.facts dt,.ourpick .lbl,.trail span,.menu-btn,.mainnav a,.bar-right .link,.strip span,.q,.foot h4,.statement .rating,.statement .sides,.scallop .row,.maker .nums span,.scard .more{text-transform:none!important}
 .btn,.chip{font-size:15px}
@@ -531,7 +532,7 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
 .band p::after{content:"  ·  לפרטים ←"}
 #lead-form input[type=tel],#lead-form input[type=date],.news input{direction:ltr;text-align:right}
 .facts div{grid-template-columns:110px 1fr}
-@media (max-width: 760px){.hero h1{font-size:clamp(50px, 15vw, 66px)!important}.facts div{grid-template-columns:90px 1fr!important}}
+@media (max-width: 760px){.facts div{grid-template-columns:90px 1fr!important}}
 
 .bar-right .lang{font:700 13px/1 var(--text);text-decoration:none;color:var(--cream);border:1.5px solid rgba(254,246,238,.55);border-radius:999px;padding:7px 11px;white-space:nowrap}
 .bar-right .lang:hover{color:var(--butter);border-color:var(--butter)}
@@ -581,7 +582,7 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
   <div class="wrap hero-grid">
     <div>
       <p class="eyebrow">סדנאות יין · סיורים · ייעוץ אישי</p>
-      <h1><span>לגום.</span><span>לספר.</span><span class="accent">לחזור.</span></h1>
+      <h1 lang="en" dir="ltr"><span>Sip.</span><span>Tell.</span><span class="accent">Repeat.</span></h1>
       <p class="lead">טעימות, סיורים וייעוץ יין אישי מיינאית מנוסה.</p>
       <div class="btns"><a class="btn rose" href="#workshops" data-lead="סדנה">הזמינו סדנה</a><a class="btn ghost" href="#story">הכירו את היינאית</a></div>
     </div>
@@ -613,17 +614,17 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
 <section class="sec stack-sec" id="workshops">
   <div class="wrap stack-grid">
     <div class="bands reveal" aria-label="שבע הסדנאות">
-      <div class="band b1" tabindex="0" role="button" data-info="w1" aria-haspopup="dialog"><h3>לגימה ראשונה</h3><p>יין טוב, חברה טובה, בלי סיבוכים.</p>
+      <div class="band b1" tabindex="0" role="button" data-info="w1" aria-haspopup="dialog"><h3>למתחילים</h3><p>יין טוב, חברה טובה, בלי סיבוכים.</p>
         <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 8h24c1 18-4 26-12 28c-8-2-13-10-12-28z"/><path d="M21 20h22" opacity=".6"/><path d="M32 36v18M22 56h20"/></svg></div>
-      <div class="band b2" tabindex="0" role="button" data-info="w2" aria-haspopup="dialog"><h3>לגימת פרימיום</h3><p>הלגימה הראשונה, מהמדף העליון.</p>
+      <div class="band b2" tabindex="0" role="button" data-info="w2" aria-haspopup="dialog"><h3>למתקדמים</h3><p>אותה חוויה, מהמדף העליון.</p>
         <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M27 4h10v12c0 4 8 7 8 14v28H19V30c0-7 8-10 8-14z"/><path d="M19 38h26M19 48h26"/><path d="M32 41l1.5 3h3l-2.5 2 1 3-3-2-3 2 1-3-2.5-2h3z" fill="currentColor" stroke="none"/></svg></div>
-      <div class="band b3" tabindex="0" role="button" data-info="w3" aria-haspopup="dialog"><h3>דרכון יין</h3><p>בוחרים מדינה, ואנחנו מוזגים את הטיול.</p>
+      <div class="band b3" tabindex="0" role="button" data-info="w3" aria-haspopup="dialog"><h3>מחתימים דרכון</h3><p>בוחרים מדינה, ואנחנו מוזגים את הטיול.</p>
         <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c-8 8-8 36 0 44M32 10c8 8 8 36 0 44"/></svg></div>
       <div class="band b4" tabindex="0" role="button" data-info="w4" aria-haspopup="dialog"><h3>תוצרת הארץ</h3><p>תוויות מוכרות ופנינים בוטיקיות.</p>
         <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58s-18-17-18-31a18 18 0 0 1 36 0c0 14-18 31-18 31z"/><g fill="currentColor" stroke="none"><circle cx="28" cy="22" r="4"/><circle cx="36" cy="22" r="4"/><circle cx="32" cy="29" r="4"/></g></svg></div>
-      <div class="band b5" tabindex="0" role="button" data-info="w5" aria-haspopup="dialog"><h3>שעה שמחה</h3><p>אחרי העבודה: היין זורם והנשנושים מוכנים.</p>
+      <div class="band b5" tabindex="0" role="button" data-info="w5" aria-haspopup="dialog"><h3>האפי האוור במשרד</h3><p>אחרי העבודה: היין זורם והנשנושים מוכנים.</p>
         <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 44 L50 22 L56 40 Z"/><path d="M8 44 v6 l48 -4 v-6"/><circle cx="34" cy="36" r="2.5" fill="currentColor"/><circle cx="44" cy="33" r="2" fill="currentColor"/><circle cx="26" cy="40" r="2" fill="currentColor"/></svg></div>
-      <div class="band b6" tabindex="0" role="button" data-info="w6" aria-haspopup="dialog"><h3>בועות לחצות</h3><p>סילבסטר: מוזגים, מתאימים ופותחים בחצות.</p>
+      <div class="band b6" tabindex="0" role="button" data-info="w6" aria-haspopup="dialog"><h3>סילבסטר של בועות</h3><p>סילבסטר: מוזגים, מתאימים ופותחים בחצות.</p>
         <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14h16c1 20-3 28-8 30c-5-2-9-10-8-30z"/><path d="M32 44v12M25 58h14"/><g fill="currentColor" stroke="none"><circle cx="30" cy="30" r="2"/><circle cx="34" cy="24" r="1.6"/><circle cx="38" cy="8" r="2.4"/><circle cx="44" cy="4" r="1.6"/></g></svg></div>
       <div class="band b7" tabindex="0" role="button" data-info="w7" aria-haspopup="dialog"><h3>המרתף של סנטה</h3><p>כריסמס: היין שסנטה היה בוחר.</p>
         <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="26" width="44" height="30" rx="2"/><path d="M8 18h48v8H8zM32 18v38"/><path d="M32 18c-6-10-16-8-14-2c2 4 14 2 14 2zM32 18c6-10 16-8 14-2c-2 4-14 2-14 2z"/></svg></div>
@@ -661,9 +662,9 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
     <div class="scallops">
       <div class="scallop">
         <svg viewBox="0 0 64 64" fill="none" stroke="#651C32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14h16c1 20-3 28-8 30c-5-2-9-10-8-30z"/><path d="M32 44v12M25 58h14"/><g fill="#CF355B" stroke="none"><circle cx="38" cy="8" r="2.6"/><circle cx="44" cy="4" r="1.8"/><circle cx="30" cy="6" r="1.6"/></g></svg>
-        <span class="tag">סילבסטר</span><h3>בועות לחצות</h3><p>מבעבעים ששווים הרמת כוסית, התאמות למסיבה ופתיחת בקבוק כמו מקצוענים.</p>
+        <span class="tag">סילבסטר</span><h3>סילבסטר של בועות</h3><p>מבעבעים ששווים הרמת כוסית, התאמות למסיבה ופתיחת בקבוק כמו מקצוענים.</p>
         <div class="row"><span>קבוצות של 5–100</span><span>כל העונה</span></div>
-        <a class="btn rose" href="https://wa.me/972508784722?text=%D7%94%D7%99%D7%99%20%D7%98%D7%99%D7%9E%D7%99%21%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%A8%D7%99%D7%99%D7%9F%20%D7%90%D7%AA%20%D7%A1%D7%93%D7%A0%D7%AA%20%22%D7%91%D7%95%D7%A2%D7%95%D7%AA%20%D7%9C%D7%97%D7%A6%D7%95%D7%AA%22%20%28%D7%A1%D7%99%D7%9C%D7%91%D7%A1%D7%98%D7%A8%29.%20%D7%94%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%A9%D7%9C%D7%A0%D7%95%3A%20%20%D7%92%D7%95%D7%93%D7%9C%20%D7%94%D7%A7%D7%91%D7%95%D7%A6%D7%94%3A%20" target="_blank" rel="noopener">שריינו תאריך</a>
+        <a class="btn rose" href="https://wa.me/972508784722?text=%D7%94%D7%99%D7%99%20%D7%98%D7%99%D7%9E%D7%99%21%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%A8%D7%99%D7%99%D7%9F%20%D7%90%D7%AA%20%D7%A1%D7%93%D7%A0%D7%AA%20%22%D7%A1%D7%99%D7%9C%D7%91%D7%A1%D7%98%D7%A8%20%D7%A9%D7%9C%20%D7%91%D7%95%D7%A2%D7%95%D7%AA%22.%20%D7%94%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%A9%D7%9C%D7%A0%D7%95%3A%20%20%D7%92%D7%95%D7%93%D7%9C%20%D7%94%D7%A7%D7%91%D7%95%D7%A6%D7%94%3A%20" target="_blank" rel="noopener">שריינו תאריך</a>
       </div>
       <div class="scallop">
         <svg viewBox="0 0 64 64" fill="none" stroke="#651C32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="26" width="44" height="30" rx="2"/><path d="M8 18h48v8H8zM32 18v38"/><path d="M32 18c-6-10-16-8-14-2c2 4 14 2 14 2zM32 18c6-10 16-8 14-2c-2 4-14 2-14 2z" stroke="#CF355B"/></svg>
@@ -788,7 +789,7 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
     <div class="f"><label for="l-name">שם</label><input id="l-name" autocomplete="name" required></div>
     <div class="f"><label for="l-phone">טלפון</label><input id="l-phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
     <div class="f full"><label for="l-what">מה מעניין אתכם</label>
-      <select id="l-what"><option>סדנה</option><option>לגימה ראשונה</option><option>לגימת פרימיום</option><option>דרכון יין</option><option>תוצרת הארץ</option><option>שעה שמחה</option><option>בועות לחצות</option><option>המרתף של סנטה</option><option>סיור יין: הרי יהודה</option><option>סיור יין: הגליל והגולן</option><option>סיור יין: מדבר הנגב</option><option>ייעוץ יין אישי</option></select></div>
+      <select id="l-what"><option>סדנה</option><option>למתחילים</option><option>למתקדמים</option><option>מחתימים דרכון</option><option>תוצרת הארץ</option><option>האפי האוור במשרד</option><option>סילבסטר של בועות</option><option>המרתף של סנטה</option><option>סיור יין: הרי יהודה</option><option>סיור יין: הגליל והגולן</option><option>סיור יין: מדבר הנגב</option><option>ייעוץ יין אישי</option></select></div>
     <div class="f"><label for="l-size">גודל הקבוצה</label><input id="l-size" type="number" min="1" inputmode="numeric" placeholder="לדוגמה 20"></div>
     <div class="f"><label for="l-date">תאריך מועדף</label><input id="l-date" type="date"></div>
     <div class="f full"><label for="l-note">עוד משהו?</label><textarea id="l-note" rows="2" placeholder="אירוע, מקום, כשרות, שפה…"></textarea></div>
@@ -808,7 +809,7 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!d.hidden)set(false)});
   var P={
     dinner:['ארוחת ערב','טוב יותר ביחד','אדום קליל ועסיסי שמשתלב נהדר עם פסטה פטריות, עוף צלוי או פיצה.','Pinot Noir, Gamay, Grenache','12–14°C','15–20 דקות לפני ההגשה','Vitkin Pinot Noir · ישראל',''],
-    date:['דייט','אהבה מלגימה ראשונה','לבן ארומטי ומלא הבעה, עם ניחוחות פרחוניים ומרקם משיי. מושלם עם פסטה שמנתית, מנות בהשראה אסייתית או פשוט שיחה טובה.','Viognier, Gewürztraminer, Chenin Blanc','10–12°C','5–10 דקות לפני ההגשה','Paul Mas Mon Viognier · צרפת',''],
+    date:['דייט','אהבה מלמתחילים','לבן ארומטי ומלא הבעה, עם ניחוחות פרחוניים ומרקם משיי. מושלם עם פסטה שמנתית, מנות בהשראה אסייתית או פשוט שיחה טובה.','Viognier, Gewürztraminer, Chenin Blanc','10–12°C','5–10 דקות לפני ההגשה','Paul Mas Mon Viognier · צרפת',''],
     gift:['מתנה','מעבר לרגיל','מוותרים על הצפוי ומפתיעים עם אדום ייחודי מזן פחות מוכר: בקבוק עם אופי וסיפור ששווה לספר.','Bituni, Mencía, Blaufränkisch','12–16°C, תלוי בסגנון','15–30 דקות לפני ההגשה','Munitz Raanan Bituni · ישראל','כ־₪100'],
     party:['מסיבה','פופ, בועות, עוד סיבוב','בועות רעננות ותוססות ששומרות על האנרגיה ומשתלבות בקלות עם נשנושים מלוחים, פינגר פוד וחגיגות ספונטניות.','Loureiro, Glera, Xarel·lo','6–8°C','רגע לפני ההגשה','Bruto de Portugal · פורטוגל','כ־₪72'],
     red:['אדום','רואים אדום','אדום עשיר ומלא הבעה, עם פירות כהים בשלים, עשבי תיבול ים־תיכוניים ונגיעת תבלין. מושלם עם בשר על האש, פסטה ברוטב עגבניות או גבינות מיושנות.','Nero d\'Avola, Syrah, Primitivo','16–18°C','20–30 דקות לפני ההגשה','I Mori Nero d\'Avola, Sicily · איטליה',''],
@@ -834,12 +835,12 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
 (function(){
   var WA='https://wa.me/972508784722';
   var D={
-    w1:['מתחילים כאן','לגימה ראשונה','יין טוב, חברה טובה, בלי סיבוכים.',['יינות קלילים ששווה להכיר','עובדות מצחיקות שתספרו בארוחה','התאמות לאוכל של כל יום ודייט יין מושלם']],
-    w2:['שדרוג','לגימת פרימיום','הלגימה הראשונה, מהמדף העליון.',['תפריט יינות פרימיום','טעימה מעמיקה יותר, עדיין בלי סנוביות','התאמות שמרגישות כמו ערב בחוץ']],
-    w3:['בחרו יעד','דרכון יין','בוחרים מדינה, ואנחנו מוזגים את הטיול.',['צרפת, איטליה, ארה״ב, ניו זילנד ועוד','היינות שמגדירים את האזור','הסיפור שמאחורי כל בקבוק']],
+    w1:['מתחילים כאן','למתחילים','יין טוב, חברה טובה, בלי סיבוכים.',['יינות קלילים ששווה להכיר','עובדות מצחיקות שתספרו בארוחה','התאמות לאוכל של כל יום ודייט יין מושלם']],
+    w2:['שדרוג','למתקדמים','אותה חוויה, מהמדף העליון.',['תפריט יינות פרימיום','טעימה מעמיקה יותר, עדיין בלי סנוביות','התאמות שמרגישות כמו ערב בחוץ']],
+    w3:['בחרו יעד','מחתימים דרכון','בוחרים מדינה, ואנחנו מוזגים את הטיול.',['צרפת, איטליה, ארה״ב, ניו זילנד ועוד','היינות שמגדירים את האזור','הסיפור שמאחורי כל בקבוק']],
     w4:['גאווה מקומית','תוצרת הארץ','מתוויות מוכרות ועד פנינים בוטיקיות נסתרות.',['היקבים המוכרים בישראל','בקבוקי בוטיק שלא תמצאו בכל מקום','סיפורים מסצנת היין המקומית']],
-    w5:['אחרי העבודה','שעה שמחה','היין זורם, הנשנושים מוכנים וכולם שמחים.',['רשימת יינות נבחרת להפי האוור','אוכל טוב שמתאים','מארחת ורגוע, בנוי לקבוצות']],
-    w6:['סילבסטר','בועות לחצות','מוזגים, מתאימים ופותחים בחצות.',['מבעבעים ששווים הרמת כוסית','התאמות לאוכל של מסיבה','פותחים ומוזגים כמו מקצוענים']],
+    w5:['אחרי העבודה','האפי האוור במשרד','היין זורם, הנשנושים מוכנים וכולם שמחים.',['רשימת יינות נבחרת להפי האוור','אוכל טוב שמתאים','מארחת ורגוע, בנוי לקבוצות']],
+    w6:['סילבסטר','סילבסטר של בועות','מוזגים, מתאימים ופותחים בחצות.',['מבעבעים ששווים הרמת כוסית','התאמות לאוכל של מסיבה','פותחים ומוזגים כמו מקצוענים']],
     w7:['כריסמס','המרתף של סנטה','היין שסנטה היה בוחר.',['תפריט היינות הכי חורפי שלנו','התאמות לארוחת החג','בקבוקים ששווים מתנה']],
     't-judean':['כשעה מתל אביב','הרי יהודה','טרסות עתיקות, קרוב לבית.',['כרמים על המדרונות עם היסטוריה ארוכה','יקבים מוכרים ויקבי בוטיק משפחתיים','טיול היום הכי קל מהעיר'],'סיור יין: הרי יהודה'],
     't-galilee':['כ־2–3 שעות מתל אביב','הגליל והגולן','גבהים קרירים, אדמה געשית ונופים גדולים.',['מהכרמים המוערכים ביותר בישראל','לבנים פריכים ואדומים אלגנטיים','מתאים ליום מלא או לסוף שבוע'],'סיור יין: הגליל והגולן'],
@@ -856,7 +857,7 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
     document.getElementById('info-line').textContent=x[2];
     var ul=document.getElementById('info-list'); ul.innerHTML=''; x[3].forEach(function(s){var li=document.createElement('li');li.textContent=s;ul.appendChild(li);});
     document.getElementById('info-meta').textContent=tour?'פרטי · יום קבוצתי · יום חברה':'קבוצות של 5–100 · משרד, אולם או בית · עברית או אנגלית · כשר לפי בקשה';
-    document.getElementById('info-wa').href=WA+'?text='+encodeURIComponent('היי טימי! אשמח לשמוע עוד על '+(tour?'הסיור ל'+x[1]:'הסדנה '+x[1])+'.');
+    document.getElementById('info-wa').href=WA+'?text='+encodeURIComponent('היי טימי! אשמח לשמוע עוד על '+(tour?'הסיור ל'+x[1]:'הסדנה "'+x[1]+'"')+'.');
     open(info);
   }
   function showLead(what){
