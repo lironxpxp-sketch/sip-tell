@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>sip&amp;tell | סדנאות יין, סיורים וייעוץ יין אישי</title>
+<meta name="description" content="סדנאות יין לצוותים ולחגיגות, סיורי יקבים בישראל וייעוץ יין אישי מיינאית מנוסה. לגום. לספר. לחזור.">
+<link rel="alternate" hreflang="en" href="https://sip-tell.com/">
+<link rel="alternate" hreflang="he" href="https://sip-tell.com/he/">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:title" content="sip&amp;tell">
+<meta property="og:description" content="סדנאות יין, סיורים וייעוץ יין אישי.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+@font-face{font-family:'Shrikhand';font-weight:400;font-display:swap;src:url(../assets/ff902d88f0.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(../assets/e75e106b9d.woff2) format('woff2')}
+/* fonts embedded so the page looks the same everywhere */
+@font-face{font-family:'Libre Caslon Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/030075d6bb.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Condensed';font-style:italic;font-weight:500;font-display:swap;src:url(../assets/2f2ddf177d.woff2) format('woff2')}
+@font-face{font-family:'Libre Caslon Condensed';font-style:italic;font-weight:400;font-display:swap;src:url(../assets/11fba9a34e.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/7cf8a1c146.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/4a162522c1.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(../assets/fc31558149.woff2) format('woff2')}
+/* DRAFT: sip&tell in a warm, retro "Riviera apéritif" mood. Vintage condensed serif + friendly sans, burgundy and cream with sunny accents. */
+:root{
+  --wine:#651C32; --wine-deep:#3D0B22; --cream:#FEF6EE; --paper:#F9EFE8;
+  --rose:#CF355B; --sky:#ABD2EB; --cobalt:#3A7BC8; --butter:#F0E87B; --sage:#B6CFD0; --olive:#6A8248; --tomato:#E2503B; --brick:#AD2724;
+  --display:'Libre Caslon Condensed', 'Times New Roman', Georgia, serif;
+  --text:'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --hh:64px;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hh);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--cream);color:var(--wine);font-family:var(--text);font-size:17px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:40;background:var(--sky)}
+[hidden]{display:none!important}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:600;text-transform:uppercase;line-height:.98;letter-spacing:.2px;text-wrap:balance;overflow-wrap:normal;hyphens:manual}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(20px, env(safe-area-inset-left,0px));padding-right:max(20px, env(safe-area-inset-right,0px))}
+.eyebrow{font:700 12px/1.2 var(--text);letter-spacing:1.6px;text-transform:uppercase}
+.draft-tag{position:fixed;z-index:60;left:max(14px, env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));background:var(--butter);color:var(--wine);font:700 11px/1 var(--text);letter-spacing:1.5px;text-transform:uppercase;padding:8px 12px;border-radius:4px;pointer-events:none;box-shadow:0 4px 14px rgba(61,11,34,.2)}
+
+/* Buttons: small radius, uppercase, solid */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 24px;border-radius:4px;border:1.5px solid transparent;font:700 13px/1 var(--text);letter-spacing:1.4px;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:background .2s ease,color .2s ease,transform .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.rose{background:var(--rose);color:var(--cream)}
+.btn.rose:hover{background:var(--wine-deep)}
+.btn.wine{background:var(--wine);color:var(--cream)}
+.btn.wine:hover{background:var(--rose)}
+.btn.ghost{border-color:currentColor;background:transparent}
+.btn.ghost:hover{background:var(--cream);color:var(--wine);border-color:var(--cream)}
+
+/* Promo bar */
+.promo{background:var(--sky);color:var(--wine);text-align:center;font-size:13px;font-weight:500}
+.promo a{display:block;padding:8px max(16px, env(safe-area-inset-right,0px)) 8px max(16px, env(safe-area-inset-left,0px));text-decoration:none}
+.promo b{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+
+/* Header with hanging logo badge */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--wine);color:var(--cream)}
+.bar{position:relative;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:var(--hh)}
+.menu-btn{justify-self:start;display:flex;align-items:center;gap:10px;background:none;border:none;color:var(--cream);font:700 12px/1 var(--text);letter-spacing:1.6px;text-transform:uppercase;cursor:pointer;min-height:44px;padding:0}
+.menu-btn i{display:flex;flex-direction:column;gap:5px}.menu-btn i b{display:block;width:24px;height:2px;background:currentColor}
+.badge-logo{position:relative;align-self:start;display:flex;align-items:flex-start;justify-content:center;width:150px;height:calc(var(--hh) + 22px);background:var(--wine);border-radius:0 0 26px 26px;padding-top:6px;box-shadow:0 10px 24px rgba(61,11,34,.25)}
+.badge-logo img{height:70px;width:auto}
+.bar-right{justify-self:end;display:flex;align-items:center;gap:14px}
+.bar-right .link{font:700 12px/1 var(--text);letter-spacing:1.6px;text-transform:uppercase;text-decoration:none;color:var(--cream)}
+.bar-right .link:hover{color:var(--butter)}
+.bar-right .btn{min-height:38px;padding:0 16px;font-size:12px}
+.mainnav{display:flex;gap:22px;margin-left:24px}
+.mainnav a{font:700 12px/1 var(--text);letter-spacing:1.6px;text-transform:uppercase;text-decoration:none}
+.mainnav a:hover{color:var(--butter)}
+@media (max-width: 1000px){.mainnav,.bar-right .link{display:none}}
+@media (max-width: 560px){.menu-btn span{display:none}.badge-logo{width:120px}.badge-logo img{height:58px}.bar-right .btn{padding:0 12px;font-size:11px;letter-spacing:1px}}
+.drawer{position:fixed;inset:0;z-index:50;background:var(--wine);color:var(--cream);overflow:auto;padding:calc(env(safe-area-inset-top,0px) + 18px) max(20px, env(safe-area-inset-right,0px)) 32px max(20px, env(safe-area-inset-left,0px))}
+.drawer .close{float:right;width:46px;height:46px;border-radius:4px;border:1.5px solid var(--cream);background:none;color:var(--cream);font-size:22px;cursor:pointer}
+.drawer nav{clear:both;display:flex;flex-direction:column;padding-top:16px}
+.drawer nav a{padding:12px 0;border-bottom:1px solid rgba(254,246,238,.18);font:600 clamp(34px, 9vw, 56px)/1 var(--display);text-transform:uppercase;text-decoration:none}
+.drawer nav a:hover{color:var(--butter)}
+
+/* Hero */
+.hero{background:var(--wine);color:var(--cream);overflow:hidden;position:relative}
+.hero-grid{display:grid;gap:36px;align-items:center;padding-block:64px 56px}
+.hero .eyebrow{color:var(--sky)}
+.hero h1{font-size:clamp(54px, 7.6vw, 104px);margin-top:16px;letter-spacing:.2px}
+.hero h1 span{display:block}
+.hero h1 .accent{color:var(--butter)}
+.hero .lead{margin-top:20px;max-width:30em;font-size:19px;color:#F3DFE4}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero-art{position:relative;max-width:460px;width:100%;margin:0 auto}
+.hero-art .frame{aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;border:6px solid var(--cream);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero-art .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.hero-art .sticker{position:absolute;left:-14px;top:18%;transform:rotate(-10deg);background:var(--butter);color:var(--wine);font:600 22px/1 var(--display);text-transform:uppercase;text-align:center;padding:14px 16px;border-radius:50%;width:112px;height:112px;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.hero-art .sprig{position:absolute;width:120px;height:auto;color:var(--butter)}
+.hero-art .s1{right:-30px;top:6%;transform:rotate(18deg)}
+.hero-art .s2{left:-40px;bottom:4%;transform:rotate(-30deg) scaleX(-1);color:var(--sky)}
+@media (min-width: 900px){.hero-grid{grid-template-columns:1.15fr .85fr;padding-block:88px 72px}}
+
+/* Marquee strip */
+.strip{background:var(--wine-deep);color:var(--cream);overflow:hidden;white-space:nowrap;border-top:1px solid rgba(254,246,238,.15)}
+.strip div{display:inline-flex;animation:slide 40s linear infinite}
+.strip span{display:inline-flex;align-items:center;gap:22px;padding:14px 22px 14px 0;font:600 24px/1 var(--display);text-transform:uppercase;letter-spacing:.5px}
+.strip span::after{content:"";width:9px;height:9px;background:var(--rose);transform:rotate(45deg)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* Sections */
+.sec{padding-block:88px}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 32px;margin-bottom:36px}
+.sec-head h2{font-size:clamp(40px, 6vw, 72px)}
+.sec-head p{max-width:26em;color:#7A3A4E}
+
+/* Where to start cards */
+.start{display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:18px}
+.scard{display:flex;flex-direction:column;background:#fff;border-radius:6px;overflow:hidden;text-decoration:none;box-shadow:0 1px 0 rgba(101,28,50,.12);transition:transform .25s ease,box-shadow .25s ease}
+.scard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(101,28,50,.16)}
+.scard .ph{position:relative;aspect-ratio:4/3.4;overflow:hidden;background:var(--wine-deep)}
+.scard .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.scard:hover .ph img{transform:scale(1.05)}
+.scard .tag{position:absolute;left:12px;top:12px;background:var(--butter);color:var(--wine);font:700 11px/1 var(--text);letter-spacing:1.2px;text-transform:uppercase;padding:7px 10px;border-radius:3px}
+.scard .body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px}
+.scard h3{font-size:32px}
+.scard p{color:#7A3A4E;font-size:16px}
+.scard .more{margin-top:10px;font:700 12px/1 var(--text);letter-spacing:1.4px;text-transform:uppercase;color:var(--rose)}
+
+/* Workshop stack */
+.stack-sec{background:var(--paper)}
+.stack-grid{display:grid;gap:40px;align-items:center}
+@media (min-width: 900px){.stack-grid{grid-template-columns:1.1fr .9fr;gap:64px}}
+.bands{display:flex;flex-direction:column;border-radius:10px;overflow:hidden;box-shadow:0 20px 50px rgba(101,28,50,.18)}
+.band{position:relative;display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:16px 22px;min-height:78px;cursor:default;transition:padding .3s ease}
+.band h3{font-size:clamp(30px, 4.2vw, 44px)}
+.band p{grid-column:1;max-height:0;overflow:hidden;opacity:0;font-size:15px;transition:max-height .35s ease,opacity .35s ease}
+.band svg{grid-row:1 / span 2;grid-column:2;width:54px;height:54px}
+.band:hover,.band:focus-within,.band.open{padding-block:22px}
+.band:hover p,.band:focus-within p,.band.open p{max-height:60px;opacity:1}
+.b1{background:#F8E6E0;color:var(--wine)}
+.b2{background:#F3D3CC;color:var(--wine)}
+.b3{background:#ECBDB8;color:var(--wine)}
+.b4{background:#E0A2A3;color:var(--wine)}
+.b5{background:#C9798A;color:var(--cream)}
+.b6{background:#A34B65;color:var(--cream)}
+.b7{background:var(--wine);color:var(--cream)}
+.stack-copy h2{font-size:clamp(44px, 6vw, 76px)}
+.stack-copy .pill{display:inline-block;background:var(--butter);color:var(--wine);font:700 11px/1 var(--text);letter-spacing:1.3px;text-transform:uppercase;padding:7px 10px;border-radius:3px;margin-bottom:16px}
+.stack-copy p{margin-top:16px;color:#7A3A4E;max-width:28em}
+.stack-copy ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:8px}
+.stack-copy li{display:flex;gap:10px;align-items:center;font-weight:500}
+.stack-copy li::before{content:"";width:8px;height:8px;background:var(--rose);transform:rotate(45deg);flex:none}
+.stack-copy .btn{margin-top:26px}
+
+/* Statement */
+.statement{text-align:center;padding-block:96px}
+.statement .rating{display:flex;justify-content:center;align-items:center;gap:10px;font:700 12px/1 var(--text);letter-spacing:1.6px;text-transform:uppercase}
+.statement h2{font-size:clamp(46px, 7.5vw, 96px);margin:18px auto 0;max-width:12em}
+.statement h2 em{font-style:italic;color:var(--rose);text-transform:none;font-weight:500}
+.statement .sides{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:26px;font:700 12px/1 var(--text);letter-spacing:1.6px;text-transform:uppercase;color:#7A3A4E}
+
+/* Winemaker feature (blue) */
+.maker{background:var(--cobalt);color:var(--cream);position:relative;overflow:hidden}
+.maker-grid{display:grid;gap:40px;align-items:center}
+@media (min-width: 900px){.maker-grid{grid-template-columns:1fr 1fr;gap:64px}}
+.maker .pill{display:inline-block;background:var(--butter);color:var(--wine);font:700 11px/1 var(--text);letter-spacing:1.3px;text-transform:uppercase;padding:7px 10px;border-radius:3px}
+.maker h2{font-size:clamp(44px, 6vw, 78px);margin-top:16px}
+.maker p.bio{margin-top:16px;max-width:30em;color:#E6EEF9;font-size:18px}
+.maker .nums{display:flex;gap:28px;margin-top:26px}
+.maker .nums b{display:block;font:600 64px/1 var(--display);color:var(--butter)}
+.maker .nums span{font:700 11px/1.2 var(--text);letter-spacing:1.4px;text-transform:uppercase}
+.trail{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.trail span{background:rgba(254,246,238,.14);border:1px solid rgba(254,246,238,.35);border-radius:3px;padding:7px 11px;font-size:13px;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
+.trail span.now{background:var(--butter);color:var(--wine);border-color:var(--butter)}
+.maker .btn{margin-top:28px}
+.polaroid{position:relative;max-width:440px;margin:0 auto;background:var(--cream);padding:14px 14px 56px;border-radius:6px;transform:rotate(2.5deg);box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.polaroid img{aspect-ratio:4/5;width:100%;object-fit:cover;border-radius:3px}
+.polaroid .cap{position:absolute;left:0;right:0;bottom:16px;text-align:center;font:500 italic 22px/1 var(--display);color:var(--wine);text-transform:none}
+.maker .sprig{position:absolute;color:var(--butter);width:160px;opacity:.95}
+.maker .m1{right:3%;top:8%;transform:rotate(25deg)}
+.maker .m2{right:44%;bottom:4%;transform:rotate(-20deg);width:110px}
+@media (max-width: 899px){.maker .sprig{display:none}}
+.bar-right .btn{white-space:nowrap}
+
+/* Scalloped holiday cards */
+.holiday{position:relative;background-size:cover;background-position:50% 40%;padding-block:120px}
+.holiday::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(61,11,34,.35),rgba(61,11,34,.6))}
+.holiday .wrap{position:relative}
+.holiday h2{text-align:center;color:var(--cream);font-size:clamp(44px, 6.5vw, 84px)}
+.holiday .sub{text-align:center;color:#F3DFE4;margin-top:12px}
+.scallops{display:grid;grid-template-columns:repeat(auto-fit, minmax(270px, 1fr));gap:22px;margin-top:44px;max-width:900px;margin-inline:auto}
+.scallop{position:relative;background:var(--cream);color:var(--wine);text-align:center;padding:64px 26px 28px;border-radius:0 0 8px 8px;margin-top:30px}
+.scallop::before{content:"";position:absolute;left:0;right:0;top:-30px;height:31px;background:radial-gradient(circle at 15px 30px, var(--cream) 15px, transparent 15.5px) 0 0/30px 31px repeat-x}
+.scallop .tag{display:inline-block;background:var(--butter);font:700 11px/1 var(--text);letter-spacing:1.3px;text-transform:uppercase;padding:7px 10px;border-radius:3px}
+.scallop h3{font-size:40px;margin-top:14px}
+.scallop p{margin-top:8px;color:#7A3A4E}
+.scallop .row{display:flex;justify-content:space-between;gap:10px;margin-top:18px;padding-top:14px;border-top:1px dashed rgba(101,28,50,.3);font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+.scallop svg{width:64px;height:64px;margin:0 auto}
+.scallop .btn{margin-top:18px}
+
+/* Tours tiles */
+.tours{display:grid;grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));gap:18px}
+.tile{position:relative;border-radius:8px;overflow:hidden;min-height:360px;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;color:var(--cream)}
+.tile svg{position:absolute;inset:0;width:100%;height:100%}
+.tile .in{position:relative}
+.tile .drive{font:700 11px/1 var(--text);letter-spacing:1.4px;text-transform:uppercase}
+.tile h3{font-size:44px;margin-top:8px}
+.tile p{margin-top:6px;font-size:15px;opacity:.95}
+.t1{background:var(--olive)}.t2{background:var(--cobalt)}.t3{background:var(--tomato)}
+.tour-photo{border-radius:8px;overflow:hidden;min-height:360px}
+.tour-photo img{width:100%;height:100%;object-fit:cover;object-position:40% 20%}
+
+/* Finder */
+.finder{background:var(--butter)}
+.finder-grid{display:grid;gap:30px;align-items:stretch}
+@media (min-width: 900px){.finder-grid{grid-template-columns:1fr 1fr}}
+.finder h2{font-size:clamp(44px, 6vw, 76px)}
+.finder .q{font:700 12px/1 var(--text);letter-spacing:1.6px;text-transform:uppercase;margin:24px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:4px;border:1.5px solid var(--wine);background:transparent;color:var(--wine);font:700 13px/1 var(--text);letter-spacing:1px;text-transform:uppercase;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--wine);color:var(--cream)}
+.result{background:var(--wine);color:var(--cream);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.result .eyebrow{color:var(--sky)}
+.result h3{font-size:clamp(38px, 4.6vw, 54px)}
+.result p{color:#F3DFE4}
+.result .serve{margin-top:auto;padding-top:14px;border-top:1px dashed rgba(254,246,238,.35);display:flex;gap:18px;flex-wrap:wrap;font:700 12px/1.3 var(--text);letter-spacing:1.2px;text-transform:uppercase;color:var(--butter)}
+.result svg{position:absolute;right:-16px;top:-10px;width:130px;height:130px;color:var(--rose);opacity:.55}
+.pop{animation:pop .35s ease}@keyframes pop{from{opacity:.3;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* Newsletter + footer */
+.news{background:var(--sky);text-align:center;padding-block:80px}
+.news h2{font-size:clamp(40px, 6vw, 72px);max-width:13em;margin:0 auto}
+.news p{margin-top:12px}
+.news form{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.news input{min-height:48px;min-width:0;width:min(360px, 100%);padding:0 16px;border-radius:4px;border:1.5px solid var(--wine);background:var(--cream);font:500 16px var(--text);color:var(--wine)}
+.news .note{margin-top:12px;font-size:14px}
+footer{background:var(--wine);color:#F3DFE4;padding-block:56px 40px}
+.foot{display:grid;gap:32px}
+@media (min-width: 900px){.foot{grid-template-columns:1.2fr repeat(3, 1fr)}}
+.foot img{width:170px}
+.foot h4{margin:0 0 10px;font:700 12px/1 var(--text);letter-spacing:1.6px;text-transform:uppercase;color:var(--sky)}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{text-decoration:none}.foot a:hover{color:var(--butter)}
+.legal{margin-top:36px;padding-top:18px;border-top:1px solid rgba(254,246,238,.18);font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== v3: one screen per section, tighter spacing, small hero photo ===== */
+.vibes{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));gap:16px;margin:28px auto 0;max-width:1100px}
+.vibes figure{margin:0;background:#fff;padding:8px;border-radius:4px;box-shadow:0 10px 26px rgba(101,28,50,.16);transform:rotate(-2deg)}
+.vibes figure:nth-child(even){transform:rotate(2deg) translateY(10px)}
+.vibes img{width:100%;height:min(240px, 26svh);object-fit:cover;border-radius:2px}
+.hero-art{max-width:min(360px, 40svh)}
+.hero-art .frame{border-width:5px}
+.hero-art .sprig{width:84px}
+.hero h1{font-size:min(104px, 7.6vw, 13svh)}
+.statement h2{font-size:min(96px, 7.5vw, 10svh)}
+.sec{padding-block:56px}
+.sec-head{margin-bottom:22px}
+.sec-head h2,.finder h2,.news h2{font-size:min(72px, 6vw, 9svh)}
+.scard .ph{aspect-ratio:auto;height:min(300px, 34svh)}
+.scard .body{padding:14px 16px 16px}
+.band{min-height:clamp(46px, 8svh, 76px);padding-block:8px}
+.band h3{font-size:min(44px, 4.2vw, 5.2svh)}
+.band svg{width:min(54px, 6svh);height:min(54px, 6svh)}
+.band:hover,.band:focus-within,.band.open{padding-block:12px}
+.stack-copy h2{font-size:min(76px, 6vw, 9svh)}
+.holiday{padding-block:56px}
+.holiday h2{font-size:min(84px, 6.5vw, 9svh)}
+.scallops{margin-top:26px}
+.scallop{padding:30px 24px 22px}
+.scallop svg{width:48px;height:48px}
+.scallop h3{font-size:min(40px, 5svh)}
+.maker h2{font-size:min(78px, 6vw, 8svh)}
+.maker p.bio{font-size:17px}
+.maker .nums b{font-size:min(64px, 8svh)}
+.polaroid{max-width:min(400px, 44svh);padding:12px 12px 48px}
+.tile,.tour-photo{min-height:0;height:min(380px, 50svh)}
+.statement{padding-block:48px}
+.news{padding-block:48px}
+@media (min-width: 900px){
+  .hero-grid{padding-block:24px;grid-template-columns:1.25fr .75fr}
+}
+@media (min-width: 900px) and (min-height: 600px){
+  html{scroll-snap-type:y mandatory}
+  .promo{scroll-snap-align:start}
+  main > section{scroll-snap-align:start;min-height:calc(100svh - var(--hh));display:flex;flex-direction:column;justify-content:center}
+  main > section > .wrap{width:100%}
+  main > .hero{scroll-snap-align:none;min-height:calc(100svh - var(--hh) - 36px)}
+  .promo a{line-height:20px;padding-block:8px}
+  .hero .hero-grid{flex:1}
+  main > .news{min-height:0}
+  footer{scroll-snap-align:end}
+}
+@media (max-width: 899px){
+  .hero-grid{padding-block:24px 28px;gap:18px}
+  .hero-art{order:-1;max-width:min(190px, 24svh);margin:0}
+  .hero-art .sprig{display:none}
+  .hero h1{font-size:clamp(46px, 13vw, 64px);margin-top:10px}
+  .hero .lead{font-size:17px;margin-top:12px}
+  .hero .btns{margin-top:18px;gap:8px}
+  .hero .btns .btn{padding:0 16px}
+  .vibes{grid-template-columns:repeat(2, minmax(0,1fr));gap:12px}
+  .vibes img{height:150px}
+  .sec{padding-block:44px}
+}
+
+/* v4: rounder hero title, medium hero photo, contact buttons */
+.hero h1{font-family:'Fraunces', Georgia, serif;font-weight:700;font-variation-settings:'SOFT' 100,'WONK' 0,'opsz' 144;text-transform:none;letter-spacing:-1px;line-height:.98}
+.hero-art{max-width:min(430px, 56svh)}
+.hero-art .sprig{width:110px}
+.say-hi{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
+.say-hi .btn svg{width:18px;height:18px}
+.news form{margin-top:22px}
+@media (max-width: 899px){.hero-art{max-width:min(196px, 24svh)}.hero-grid{padding-block:18px 22px}}
+.hero h1{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!important;font-variation-settings:normal!important;text-transform:uppercase!important;letter-spacing:1px!important;line-height:1.02!important;font-size:min(96px, 7vw, 11.5svh)}
+@media (max-width: 899px){.hero h1{font-size:min(58px, 12vw, 7svh)}.hero-art{max-width:min(196px, 22svh)}}
+
+/* v5: every headline in Shrikhand */
+h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.5px;line-height:1.05}
+.statement h2 em{font-family:'Shrikhand', Georgia, serif;font-style:normal;text-transform:uppercase;font-weight:400}
+.sec-head h2,.finder h2,.news h2{font-size:min(56px, 4.8vw, 7.5svh)}
+.stack-copy h2{font-size:min(56px, 4.6vw, 7svh)}
+.statement h2{font-size:min(70px, 5.6vw, 8svh)}
+.holiday h2{font-size:min(64px, 5vw, 7.5svh)}
+.maker h2{font-size:min(58px, 4.6vw, 6.6svh)}
+.scard h3{font-size:24px}
+.band h3{font-size:min(30px, 3vw, 3.8svh)}
+.scallop h3{font-size:min(30px, 3.8svh)}
+.tile h3{font-size:30px}
+.result h3{font-size:min(36px, 3.4vw, 5svh)}
+.drawer nav a{font-family:'Shrikhand', Georgia, serif;font-weight:400;font-size:clamp(28px, 7vw, 44px)}
+@media (max-width: 899px){
+  .sec-head h2,.finder h2,.news h2,.stack-copy h2,.holiday h2,.maker h2{font-size:clamp(30px, 8.6vw, 40px)}
+  .statement h2{font-size:clamp(32px, 9vw, 44px)}
+  .band h3{font-size:22px}
+}
+@media (max-width: 899px) and (max-height: 780px){.hero .eyebrow{display:none}.hero-art{max-width:min(150px, 19svh)}.hero .lead{font-size:15px}.hero .btns .btn{min-height:40px;padding:0 12px;font-size:11px}.hero-grid{gap:12px;padding-block:14px 16px}.strip span{font-size:18px;padding-block:10px}}
+
+/* v6: pop-ups */
+.band,.tile{cursor:pointer}
+.band:focus-visible,.tile:focus-visible{outline:3px solid var(--butter);outline-offset:-3px}
+.tile{transition:transform .25s ease}.tile:hover{transform:translateY(-4px)}
+.tile .in::after{content:"See the tour →";display:inline-block;margin-top:10px;font:700 11px/1 var(--text);letter-spacing:1.4px;text-transform:uppercase;border-bottom:1.5px solid currentColor;padding-bottom:3px}
+.band p::after{content:"  ·  See details →";font-weight:700}
+.modal{width:min(560px, calc(100vw - 32px));max-height:calc(100dvh - 40px);overflow:auto;border:none;border-radius:10px;padding:30px 28px 26px;background:var(--cream);color:var(--wine);box-shadow:0 30px 80px rgba(61,11,34,.45)}
+.modal::backdrop{background:rgba(61,11,34,.6)}
+.modal .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:4px;border:1.5px solid var(--wine);background:none;color:var(--wine);font-size:22px;cursor:pointer}
+.modal .eyebrow{color:var(--rose)}
+.modal h3{font-size:clamp(30px, 6vw, 40px);margin-top:8px;padding-right:36px}
+.modal .line{margin-top:8px;color:#7A3A4E;font-size:17px}
+.modal ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:8px}
+.modal li{display:flex;gap:10px;align-items:baseline;font-weight:500}
+.modal li::before{content:"";width:8px;height:8px;background:var(--rose);transform:rotate(45deg);flex:none}
+.modal .meta{margin-top:16px;padding-top:12px;border-top:1px dashed rgba(101,28,50,.3);font:700 12px/1.5 var(--text);letter-spacing:1.2px;text-transform:uppercase}
+.mbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+#lead-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+#lead-form .full{grid-column:1 / -1}
+#lead-form .f{display:flex;flex-direction:column;gap:5px;min-width:0}
+#lead-form label{font:700 11px/1 var(--text);letter-spacing:1.3px;text-transform:uppercase}
+#lead-form input,#lead-form select,#lead-form textarea{font:500 16px var(--text);color:var(--wine);background:#fff;border:1.5px solid rgba(101,28,50,.35);border-radius:4px;padding:10px 12px;min-height:44px;width:100%}
+#lead-form textarea{resize:vertical}
+#lead-form .err{color:var(--brick);font-weight:700;font-size:14px}
+.modal .now{margin-top:14px;font-size:15px;text-align:center}
+.modal .now a{font-weight:700;color:var(--rose)}
+@media (max-width: 520px){#lead-form{grid-template-columns:1fr}.modal{padding:26px 18px 20px}}
+
+/* v7: find your bottle with full picks */
+.result{gap:10px;padding:26px 26px 22px}
+.result h3{font-size:min(34px, 3.2vw, 4.6svh)!important}
+.result #p-d{font-size:16px;line-height:1.5}
+.facts{margin:4px 0 0;display:grid;gap:6px;padding-top:12px;border-top:1px dashed rgba(254,246,238,.35)}
+.facts div{display:grid;grid-template-columns:120px 1fr;gap:10px;align-items:baseline}
+.facts dt{font:700 11px/1.3 var(--text);letter-spacing:1.3px;text-transform:uppercase;color:var(--sky)}
+.facts dd{margin:0;font-size:15px;color:#F7E7EC}
+.ourpick{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;background:var(--butter);color:var(--wine);border-radius:6px;padding:12px 14px}
+.ourpick .lbl{font:700 11px/1 var(--text);letter-spacing:1.3px;text-transform:uppercase}
+.ourpick b{font-size:16px}
+.ourpick .price{margin-left:auto;font:700 13px/1 var(--text)}
+.finder .q{margin-top:22px}
+@media (max-width: 520px){.facts div{grid-template-columns:1fr;gap:2px}}
+
+/* ===== Phone layout (v8): compact, one idea per screen, fewer and smaller photos ===== */
+@media (max-width: 760px){
+  :root{--hh:56px}
+  body{font-size:16px}
+  .promo{font-size:12px}
+  .promo a{padding-block:7px;line-height:1.3}
+  .bar{height:56px}
+  .badge-logo{width:auto;height:56px;padding:0;border-radius:0;box-shadow:none;background:none;align-self:center;align-items:center}
+  .badge-logo img{height:44px}
+  .bar-right .btn{min-height:36px;padding:0 12px;font-size:11px;letter-spacing:.8px}
+  .wrap{padding-left:max(18px, env(safe-area-inset-left,0px));padding-right:max(18px, env(safe-area-inset-right,0px))}
+
+  /* Opening: text only, centered */
+  .hero-art{display:none!important}
+  .hero{min-height:0!important}
+  .hero-grid{padding-block:40px 36px!important;text-align:center;gap:0!important}
+  .hero .eyebrow{display:block!important;font-size:11px;letter-spacing:1.4px}
+  .hero h1{font-size:clamp(54px, 17vw, 72px)!important;margin-top:14px}
+  .hero .lead{font-size:17px!important;margin:16px auto 0;max-width:22em}
+  .hero .btns{justify-content:center;margin-top:24px!important;flex-direction:column;align-items:stretch;gap:10px!important}
+  .hero .btns .btn{min-height:48px!important;font-size:13px!important;padding:0 18px!important}
+  .strip span{font-size:17px;padding-block:10px}
+
+  /* Section rhythm */
+  .sec,.statement,.holiday,.news{padding-block:44px!important}
+  .sec-head{margin-bottom:18px}
+  .sec-head h2,.finder h2,.news h2,.stack-copy h2,.holiday h2,.maker h2{font-size:clamp(30px, 9vw, 38px)!important}
+  .statement h2{font-size:clamp(30px, 9vw, 38px)!important}
+  .sec-head p,.stack-copy p,.maker p.bio{font-size:16px}
+
+  /* Where to start: compact rows with a small square photo */
+  .start{grid-template-columns:1fr;gap:12px}
+  .scard{display:grid;grid-template-columns:112px 1fr;align-items:stretch}
+  .scard .ph{height:auto!important;min-height:128px;aspect-ratio:auto}
+  .scard .tag{left:6px;top:6px;font-size:9px;padding:5px 6px}
+  .scard .body{padding:12px 14px;gap:4px}
+  .scard h3{font-size:21px!important}
+  .scard p{font-size:14px;line-height:1.4}
+  .scard .more{margin-top:4px;font-size:11px}
+
+  /* Workshops */
+  .stack-grid{gap:26px}
+  .stack-copy{order:-1}
+  .stack-copy ul{display:none}
+  .stack-copy .btn{margin-top:16px}
+  .band{min-height:52px!important;padding:8px 16px!important}
+  .band h3{font-size:20px!important}
+  .band svg{width:30px!important;height:30px!important}
+  .band p{display:none}
+
+  /* Photo row: a swipeable strip instead of a tall grid */
+  .vibes{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:22px -18px 0;padding:6px 18px 14px;scrollbar-width:none}
+  .vibes::-webkit-scrollbar{display:none}
+  .vibes figure{flex:0 0 62%;scroll-snap-align:center;transform:none!important}
+  .vibes img{height:170px!important}
+  .statement .sides{gap:6px 16px;margin-top:16px;font-size:11px}
+
+  /* Holiday: compact cards */
+  .holiday .sub{font-size:15px}
+  .scallops{grid-template-columns:1fr;gap:16px;margin-top:20px}
+  .scallop{padding:22px 18px 18px!important;margin-top:24px}
+  .scallop svg{display:none}
+  .scallop h3{font-size:24px!important;margin-top:10px}
+  .scallop p{font-size:15px}
+  .scallop .row{margin-top:12px;padding-top:10px;font-size:12px}
+  .scallop .btn{margin-top:12px;width:100%}
+
+  /* Winemaker: smaller photo after the text */
+  .maker .sprig{display:none}
+  .maker-grid{gap:24px}
+  .maker .nums{gap:22px;margin-top:18px}
+  .maker .nums b{font-size:44px!important}
+  .trail{gap:6px;margin-top:16px}
+  .trail span{font-size:11px;padding:5px 8px}
+  .maker .btn{margin-top:20px}
+  .polaroid{max-width:230px!important;padding:8px 8px 34px!important}
+  .polaroid .cap{font-size:17px;bottom:10px}
+
+  /* Tours: short tiles */
+  .tours{grid-template-columns:1fr;gap:12px}
+  .tile{height:auto!important;min-height:132px!important;padding:16px 18px}
+  .tile svg{opacity:.45}
+  .tile h3{font-size:26px!important;margin-top:4px}
+  .tile p{font-size:14px}
+  .tile .in::after{margin-top:8px}
+
+  /* Find your bottle */
+  .finder .q{margin:16px 0 8px}
+  .chip{min-height:40px;padding:0 12px;font-size:12px}
+  .result{padding:20px 18px!important}
+  .result h3{font-size:26px!important}
+  .result #p-d{font-size:15px}
+  .result svg{width:90px;height:90px}
+  .facts div{grid-template-columns:96px 1fr!important;gap:8px!important}
+  .facts dd{font-size:14px}
+
+  /* Contact + footer */
+  .say-hi{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .say-hi .btn{padding:0 10px;font-size:12px}
+  .news form{flex-direction:column;align-items:stretch}
+  .news input{width:100%}
+  footer{padding-block:40px 32px}
+  .foot{grid-template-columns:1fr 1fr;gap:24px}
+  .foot > div:first-child{grid-column:1 / -1}
+  .foot img{width:140px}
+}
+
+@media (max-width: 760px){
+  .bar{grid-template-columns:auto 1fr auto!important;column-gap:12px}
+  .badge-logo{justify-self:start}
+  .mainnav{display:none}
+  .tile svg{display:none}
+}
+
+/* Phones: show everything right away, no fade-in on scroll */
+@media (max-width: 899px){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* ===== Hebrew (RTL) ===== */
+@font-face{font-family:'Suez One';font-weight:400;font-display:swap;src:url(../assets/suez-one-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Suez One';font-weight:400;font-display:swap;src:url(../assets/suez-one-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Assistant';font-weight:400;font-display:swap;src:url(../assets/assistant-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Assistant';font-weight:600;font-display:swap;src:url(../assets/assistant-hebrew-600-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Assistant';font-weight:700;font-display:swap;src:url(../assets/assistant-hebrew-700-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:'Assistant';font-weight:400;font-display:swap;src:url(../assets/assistant-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Assistant';font-weight:600;font-display:swap;src:url(../assets/assistant-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Assistant';font-weight:700;font-display:swap;src:url(../assets/assistant-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--display:'Suez One', 'Times New Roman', serif;--text:'Assistant', system-ui, sans-serif}
+body{font-family:var(--text);font-size:18px}
+*{letter-spacing:0!important}
+h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:none!important;font-weight:400!important;line-height:1.15!important}
+.hero h1{font-family:'Suez One', serif!important;font-size:min(104px, 8vw, 12.5svh)!important;line-height:1.05!important}
+.statement h2 em{font-family:'Suez One', serif!important}
+.eyebrow,.btn,.chip,.drive,.tag,.pill,.label,.facts dt,.ourpick .lbl,.trail span,.menu-btn,.mainnav a,.bar-right .link,.strip span,.q,.foot h4,.statement .rating,.statement .sides,.scallop .row,.maker .nums span,.scard .more{text-transform:none!important}
+.btn,.chip{font-size:15px}
+.eyebrow{font-size:14px}
+.strip{direction:ltr}.strip span{direction:rtl;font-family:'Suez One', serif;font-size:22px}
+.modal .x{right:auto;left:12px}
+.modal h3{padding-right:0;padding-left:36px}
+.result svg{right:auto;left:-16px}
+.mainnav{margin-left:0;margin-right:24px}
+.maker .m1{right:auto;left:3%}
+.maker .m2{right:auto;left:44%}
+.mainnav a,.menu-btn,.bar-right .link{font-size:14px}
+.ourpick .price{margin-left:0;margin-right:auto}
+.tile .in::after{content:"לפרטי הסיור ←"}
+.band p::after{content:"  ·  לפרטים ←"}
+#lead-form input[type=tel],#lead-form input[type=date],.news input{direction:ltr;text-align:right}
+.facts div{grid-template-columns:110px 1fr}
+@media (max-width: 760px){.hero h1{font-size:clamp(50px, 15vw, 66px)!important}.facts div{grid-template-columns:90px 1fr!important}}
+
+.bar-right .lang{font:700 13px/1 var(--text);text-decoration:none;color:var(--cream);border:1.5px solid rgba(254,246,238,.55);border-radius:999px;padding:7px 11px;white-space:nowrap}
+.bar-right .lang:hover{color:var(--butter);border-color:var(--butter)}
+@media (max-width:760px){.bar-right{gap:8px}.bar-right .lang{padding:6px 9px;font-size:12px}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- vine sprig: stem with leaves and a tiny grape cluster -->
+    <symbol id="sprig" viewBox="0 0 120 160">
+      <path d="M60 156 C58 120 62 84 74 52 C80 36 88 22 96 10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+      <path d="M62 120 C40 116 26 102 22 84 C42 84 58 96 62 120Z" fill="currentColor"/>
+      <path d="M66 96 C88 92 102 78 106 60 C86 60 70 72 66 96Z" fill="currentColor"/>
+      <path d="M72 64 C54 58 44 44 44 28 C62 30 74 44 72 64Z" fill="currentColor"/>
+      <g fill="currentColor"><circle cx="96" cy="108" r="7"/><circle cx="108" cy="114" r="7"/><circle cx="100" cy="122" r="7"/><circle cx="112" cy="128" r="6"/><circle cx="104" cy="136" r="6"/></g>
+      <path d="M86 98 C92 100 96 104 98 108" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="promo"><a href="#holiday">סדנאות החגים לצוותים פתוחות להרשמה. <b>בחרו תאריך ←</b></a></div>
+
+<header>
+  <div class="wrap bar">
+    <div style="display:flex;align-items:center">
+      <button class="menu-btn" id="open-menu" type="button" aria-expanded="false" aria-controls="drawer" aria-label="פתיחת תפריט"><i><b></b><b></b><b></b></i><span>תפריט</span></button>
+      <nav class="mainnav" aria-label="ראשי"><a href="#workshops">סדנאות</a><a href="#tours">סיורים</a><a href="#finder">המלצות יין</a></nav>
+    </div>
+    <a class="badge-logo" href="#top" aria-label="sip&amp;tell דף הבית"><img src="../assets/c9101156c4.png" alt="sip&amp;tell"></a>
+    <div class="bar-right"><a class="lang" href="/" hreflang="en" lang="en">EN</a><a class="link" href="#contact">צור קשר</a><a class="btn rose" href="#workshops" data-lead="סדנה">הזמינו סדנה</a></div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden role="dialog" aria-modal="true" aria-label="תפריט">
+  <button class="close" id="close-menu" type="button" aria-label="סגירת תפריט">×</button>
+  <nav>
+    <a href="#start">מתחילים כאן</a><a href="#workshops">סדנאות</a><a href="#holiday">מיוחדים לחגים</a><a href="#story">היינאית</a><a href="#tours">סיורים</a><a href="#finder">מצאו את הבקבוק שלכם</a><a href="#contact">צור קשר</a>
+  </nav>
+  <a class="btn rose" href="#workshops" data-lead="סדנה" style="margin-top:26px">הזמינו סדנה</a>
+</div>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">סדנאות יין · סיורים · ייעוץ אישי</p>
+      <h1><span>לגום.</span><span>לספר.</span><span class="accent">לחזור.</span></h1>
+      <p class="lead">טעימות, סיורים וייעוץ יין אישי מיינאית מנוסה.</p>
+      <div class="btns"><a class="btn rose" href="#workshops" data-lead="סדנה">הזמינו סדנה</a><a class="btn ghost" href="#story">הכירו את היינאית</a></div>
+    </div>
+    <div class="hero-art">
+      <svg class="sprig s1" aria-hidden="true"><use href="#sprig"/></svg>
+      <svg class="sprig s2" aria-hidden="true"><use href="#sprig"/></svg>
+      <div class="frame"><img src="../assets/8b9649144a.jpg" alt="היינאית עובדת בכרם בזמן הבציר" style="object-position:50% 32%"></div>
+    </div>
+  </div>
+  <div class="strip" aria-hidden="true"><div>
+    <span>7 בצירים</span><span>7 מדינות</span><span>בלי סנוביות</span><span>כשר לפי בקשה</span><span>עברית ואנגלית</span><span>צוותים ומסיבות</span>
+    <span>7 בצירים</span><span>7 מדינות</span><span>בלי סנוביות</span><span>כשר לפי בקשה</span><span>עברית ואנגלית</span><span>צוותים ומסיבות</span>
+  </div></div>
+</section>
+
+<!-- WHERE TO START -->
+<section class="sec" id="start">
+  <div class="wrap reveal">
+    <div class="sec-head"><h2>מאיפה מתחילים</h2><p>שלוש דרכים למזוג, וכל אחת מותאמת לאנשים שלכם ולטעם שלכם.</p></div>
+    <div class="start">
+      <a class="scard" href="#workshops"><div class="ph"><img src="../assets/cb32500b7c.jpg" alt="מוזגת יין לאורחים בשולחן טעימות בחוץ" style="object-position:30% 25%"><span class="tag">מתחילים כאן</span></div><div class="body"><h3>סדנאות</h3><p>טעימות מודרכות לצוותים, לחברים ולחגיגות.</p><span class="more">לכל 7 הסדנאות ←</span></div></a>
+      <a class="scard" href="#tours"><div class="ph"><img src="../assets/760c7bad18.jpg" alt="כרמים בסתיו מעל כפר באוסטריה" style="object-position:50% 70%"><span class="tag">טיול יום</span></div><div class="body"><h3>סיורי יין</h3><p>היקבים של ישראל, עם מי שעבדה בתוך המרתף.</p><span class="more">בחרו אזור ←</span></div></a>
+      <a class="scard" href="#finder"><div class="ph"><img src="../assets/2937f29c5d.jpg" alt="חדר טעימות ערוך עם שורות של כוסות ובקבוקים" style="object-position:50% 55%"><span class="tag">אישי</span></div><div class="body"><h3>ייעוץ אישי</h3><p>הבקבוק הנכון למתנה, לארוחה או למרתף שלכם.</p><span class="more">מצאו את הבקבוק שלכם ←</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- WORKSHOP STACK -->
+<section class="sec stack-sec" id="workshops">
+  <div class="wrap stack-grid">
+    <div class="bands reveal" aria-label="שבע הסדנאות">
+      <div class="band b1" tabindex="0" role="button" data-info="w1" aria-haspopup="dialog"><h3>לגימה ראשונה</h3><p>יין טוב, חברה טובה, בלי סיבוכים.</p>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 8h24c1 18-4 26-12 28c-8-2-13-10-12-28z"/><path d="M21 20h22" opacity=".6"/><path d="M32 36v18M22 56h20"/></svg></div>
+      <div class="band b2" tabindex="0" role="button" data-info="w2" aria-haspopup="dialog"><h3>לגימת פרימיום</h3><p>הלגימה הראשונה, מהמדף העליון.</p>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M27 4h10v12c0 4 8 7 8 14v28H19V30c0-7 8-10 8-14z"/><path d="M19 38h26M19 48h26"/><path d="M32 41l1.5 3h3l-2.5 2 1 3-3-2-3 2 1-3-2.5-2h3z" fill="currentColor" stroke="none"/></svg></div>
+      <div class="band b3" tabindex="0" role="button" data-info="w3" aria-haspopup="dialog"><h3>דרכון יין</h3><p>בוחרים מדינה, ואנחנו מוזגים את הטיול.</p>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c-8 8-8 36 0 44M32 10c8 8 8 36 0 44"/></svg></div>
+      <div class="band b4" tabindex="0" role="button" data-info="w4" aria-haspopup="dialog"><h3>תוצרת הארץ</h3><p>תוויות מוכרות ופנינים בוטיקיות.</p>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M32 58s-18-17-18-31a18 18 0 0 1 36 0c0 14-18 31-18 31z"/><g fill="currentColor" stroke="none"><circle cx="28" cy="22" r="4"/><circle cx="36" cy="22" r="4"/><circle cx="32" cy="29" r="4"/></g></svg></div>
+      <div class="band b5" tabindex="0" role="button" data-info="w5" aria-haspopup="dialog"><h3>שעה שמחה</h3><p>אחרי העבודה: היין זורם והנשנושים מוכנים.</p>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 44 L50 22 L56 40 Z"/><path d="M8 44 v6 l48 -4 v-6"/><circle cx="34" cy="36" r="2.5" fill="currentColor"/><circle cx="44" cy="33" r="2" fill="currentColor"/><circle cx="26" cy="40" r="2" fill="currentColor"/></svg></div>
+      <div class="band b6" tabindex="0" role="button" data-info="w6" aria-haspopup="dialog"><h3>בועות לחצות</h3><p>סילבסטר: מוזגים, מתאימים ופותחים בחצות.</p>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14h16c1 20-3 28-8 30c-5-2-9-10-8-30z"/><path d="M32 44v12M25 58h14"/><g fill="currentColor" stroke="none"><circle cx="30" cy="30" r="2"/><circle cx="34" cy="24" r="1.6"/><circle cx="38" cy="8" r="2.4"/><circle cx="44" cy="4" r="1.6"/></g></svg></div>
+      <div class="band b7" tabindex="0" role="button" data-info="w7" aria-haspopup="dialog"><h3>המרתף של סנטה</h3><p>כריסמס: היין שסנטה היה בוחר.</p>
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="26" width="44" height="30" rx="2"/><path d="M8 18h48v8H8zM32 18v38"/><path d="M32 18c-6-10-16-8-14-2c2 4 14 2 14 2zM32 18c6-10 16-8 14-2c-2 4-14 2-14 2z"/></svg></div>
+    </div>
+    <div class="stack-copy reveal">
+      <span class="pill">מערבבים ומתאימים · 7 סדנאות</span>
+      <h2>בנו את ערב הטעימות שלכם</h2>
+      <p>בוחרים סדנה ומקום (משרד, אולם או בית), ואני מביאה את כל השאר.</p>
+      <ul><li>יינות שנבחרו לקבוצה שלכם</li><li>כוסות והקמה מלאה</li><li>בעברית או באנגלית</li><li>תפריט כשר לפי בקשה</li></ul>
+      <a class="btn wine" href="#contact" data-lead="סדנה">קבלו הצעת מחיר</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATEMENT -->
+<section class="statement">
+  <div class="wrap reveal">
+    <p class="rating">מהכרם לכוס שלכם</p>
+    <h2>יין טוב טעים יותר <em>עם סיפור</em></h2>
+    <div class="sides"><span>נוצר בשביל ביחד</span><span>מסופר בידי יינאית</span><span>נמזג עם חיוך</span></div>
+    <div class="vibes">
+      <figure><img src="../assets/301134313b.jpg" alt="יושבים על חומת הכרם של רומנה-קונטי" style="object-position:50% 62%"></figure>
+      <figure><img src="../assets/5f68cb8c6e.jpg" alt="כבשים בין גפנים חורפיות בשקיעה"></figure>
+      <figure><img src="../assets/5d59593365.jpg" alt="שולחן טעימות ביקב ערוך עם כוסות ודפי טעימה" style="object-position:50% 60%"></figure>
+      <figure><img src="../assets/d892b88d02.jpg" alt="שורות כרם בחורף מעל אגם והרים"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- HOLIDAY SCALLOPS -->
+<section class="holiday" id="holiday" style="background-image:url('../assets/5346adcdbd.jpg')">
+  <div class="wrap reveal">
+    <h2>מיוחדים לחגים</h2>
+    <p class="sub">לאירועי סוף שנה לצוותים ולקבוצות חגיגיות. בתאריך שלכם, במקום שלכם.</p>
+    <div class="scallops">
+      <div class="scallop">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#651C32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 14h16c1 20-3 28-8 30c-5-2-9-10-8-30z"/><path d="M32 44v12M25 58h14"/><g fill="#CF355B" stroke="none"><circle cx="38" cy="8" r="2.6"/><circle cx="44" cy="4" r="1.8"/><circle cx="30" cy="6" r="1.6"/></g></svg>
+        <span class="tag">סילבסטר</span><h3>בועות לחצות</h3><p>מבעבעים ששווים הרמת כוסית, התאמות למסיבה ופתיחת בקבוק כמו מקצוענים.</p>
+        <div class="row"><span>קבוצות של 5–100</span><span>כל העונה</span></div>
+        <a class="btn rose" href="https://wa.me/972508784722?text=%D7%94%D7%99%D7%99%20%D7%98%D7%99%D7%9E%D7%99%21%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%A8%D7%99%D7%99%D7%9F%20%D7%90%D7%AA%20%D7%A1%D7%93%D7%A0%D7%AA%20%22%D7%91%D7%95%D7%A2%D7%95%D7%AA%20%D7%9C%D7%97%D7%A6%D7%95%D7%AA%22%20%28%D7%A1%D7%99%D7%9C%D7%91%D7%A1%D7%98%D7%A8%29.%20%D7%94%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%A9%D7%9C%D7%A0%D7%95%3A%20%20%D7%92%D7%95%D7%93%D7%9C%20%D7%94%D7%A7%D7%91%D7%95%D7%A6%D7%94%3A%20" target="_blank" rel="noopener">שריינו תאריך</a>
+      </div>
+      <div class="scallop">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#651C32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="26" width="44" height="30" rx="2"/><path d="M8 18h48v8H8zM32 18v38"/><path d="M32 18c-6-10-16-8-14-2c2 4 14 2 14 2zM32 18c6-10 16-8 14-2c-2 4-14 2-14 2z" stroke="#CF355B"/></svg>
+        <span class="tag">כריסמס</span><h3>המרתף של סנטה</h3><p>היינות הכי חורפיים שלנו, התאמות לארוחת החג ובקבוקים ששווים מתנה.</p>
+        <div class="row"><span>קבוצות של 5–100</span><span>כל העונה</span></div>
+        <a class="btn rose" href="https://wa.me/972508784722?text=%D7%94%D7%99%D7%99%20%D7%98%D7%99%D7%9E%D7%99%21%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%A8%D7%99%D7%99%D7%9F%20%D7%90%D7%AA%20%D7%A1%D7%93%D7%A0%D7%AA%20%22%D7%94%D7%9E%D7%A8%D7%AA%D7%A3%20%D7%A9%D7%9C%20%D7%A1%D7%A0%D7%98%D7%94%22%20%28%D7%9B%D7%A8%D7%99%D7%A1%D7%9E%D7%A1%29.%20%D7%94%D7%AA%D7%90%D7%A8%D7%99%D7%9A%20%D7%A9%D7%9C%D7%A0%D7%95%3A%20%20%D7%92%D7%95%D7%93%D7%9C%20%D7%94%D7%A7%D7%91%D7%95%D7%A6%D7%94%3A%20" target="_blank" rel="noopener">שריינו תאריך</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WINEMAKER -->
+<section class="sec maker" id="story">
+  <svg class="sprig m1" aria-hidden="true"><use href="#sprig"/></svg>
+  <svg class="sprig m2" aria-hidden="true"><use href="#sprig"/></svg>
+  <div class="wrap maker-grid">
+    <div class="reveal">
+      <span class="pill">הכירו את היינאית</span>
+      <h2>שבעה בצירים. סיפור טוב אחד.</h2>
+      <p class="bio">היי, אני טימי. תואר שני בגידול גפנים וייננות, MBA וחך של סומלייה. עקבתי אחרי הבציר מסביב לעולם, ועכשיו אני מוזגת את כל זה לטעימות, לסיורים ולייעוץ אישי.</p>
+      <div class="nums"><div><b>7</b><span>בצירים</span></div><div><b>7</b><span>מדינות</span></div><div><b>7</b><span>יקבים</span></div></div>
+      <div class="trail"><span>תל אביב</span><span>סונומה</span><span>נאפה</span><span>ניו זילנד</span><span>יוון</span><span>אוסטריה</span><span>ארגנטינה</span><span class="now">דנמרק</span></div>
+      <a class="btn rose" href="https://wa.me/972508784722?text=%D7%94%D7%99%D7%99%20%D7%98%D7%99%D7%9E%D7%99%21" target="_blank" rel="noopener">שלחו הודעה</a>
+    </div>
+    <div class="polaroid reveal"><img src="../assets/64bbc66fd5.jpg" alt="טימי עם כוס יין, יושבת על חביות עץ אלון במרתף" style="object-position:45% 20%"><span class="cap">לחיים!</span></div>
+  </div>
+</section>
+
+<!-- TOURS -->
+<section class="sec" id="tours">
+  <div class="wrap reveal">
+    <div class="sec-head"><h2>פוגשים את היין במקום שבו הוא נולד</h2><p>סיורי יום פרטיים, קבוצתיים ולחברות, בהדרכת יינאית.</p></div>
+    <div class="tours">
+      <div class="tile t1" tabindex="0" role="button" data-info="t-judean" aria-haspopup="dialog">
+        <svg viewBox="0 0 300 360" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="none" stroke="#F0E87B" stroke-width="3" stroke-linecap="round" opacity=".9"><path d="M0 150 C60 110 110 120 160 140 C210 160 250 120 300 110"/><path d="M0 180 C70 150 120 160 170 175 C220 190 260 160 300 150" opacity=".7"/><path d="M0 210 C70 185 130 195 180 205 C230 215 265 195 300 188" opacity=".5"/></g><circle cx="230" cy="60" r="26" fill="#F0E87B"/></svg>
+        <div class="in"><span class="drive">כשעה מתל אביב</span><h3>הרי יהודה</h3><p>טרסות עתיקות ויקבי בוטיק משפחתיים.</p></div></div>
+      <div class="tile t2" tabindex="0" role="button" data-info="t-galilee" aria-haspopup="dialog">
+        <svg viewBox="0 0 300 360" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M0 200 L90 90 L130 140 L190 50 L300 200 Z" fill="#ABD2EB" opacity=".55"/><path d="M170 80 l20 -30 l20 30" fill="#FEF6EE"/><path d="M0 230 C80 210 160 220 300 205" fill="none" stroke="#FEF6EE" stroke-width="3" opacity=".6"/></svg>
+        <div class="in"><span class="drive">כ־2–3 שעות מתל אביב</span><h3>הגליל והגולן</h3><p>גבהים קרירים ואדמה געשית.</p></div></div>
+      <div class="tile t3" tabindex="0" role="button" data-info="t-negev" aria-haspopup="dialog">
+        <svg viewBox="0 0 300 360" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><circle cx="90" cy="80" r="34" fill="#F0E87B"/><path d="M0 190 C70 160 140 165 200 185 C240 198 270 190 300 180 V230 H0Z" fill="#AD2724" opacity=".55"/><path d="M220 170 v-40 M220 148 c-12 0 -16 -8 -16 -16 M220 140 c12 0 16 -8 16 -16" stroke="#FEF6EE" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+        <div class="in"><span class="drive">כשעתיים מתל אביב</span><h3>מדבר הנגב</h3><p>גפנים במקום שאף אחד לא מצפה להן.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINDER -->
+<section class="sec finder" id="finder">
+  <div class="wrap finder-grid reveal">
+    <div>
+      <p class="eyebrow">עזרה ביין, בחינם</p>
+      <h2 style="margin-top:12px">מצאו את הבקבוק שלכם</h2>
+      <p class="q" id="q1">מה האירוע?</p>
+      <div class="chips" role="group" aria-labelledby="q1"><button class="chip" type="button" data-pick="dinner" aria-pressed="true">ארוחת ערב</button><button class="chip" type="button" data-pick="date" aria-pressed="false">דייט</button><button class="chip" type="button" data-pick="gift" aria-pressed="false">מתנה</button><button class="chip" type="button" data-pick="party" aria-pressed="false">מסיבה</button></div>
+      <p class="q" id="q2">על מה מתחשק לכם?</p>
+      <div class="chips" role="group" aria-labelledby="q2"><button class="chip" type="button" data-pick="red" aria-pressed="false">אדום</button><button class="chip" type="button" data-pick="white" aria-pressed="false">לבן</button><button class="chip" type="button" data-pick="rose" aria-pressed="false">רוזה</button><button class="chip" type="button" data-pick="sparkling" aria-pressed="false">מבעבע</button></div>
+    </div>
+    <div class="result" id="pick" aria-live="polite">
+      <svg aria-hidden="true"><use href="#sprig"/></svg>
+      <p class="eyebrow" id="p-k">ארוחת ערב</p>
+      <h3 id="p-t">טוב יותר ביחד</h3>
+      <p id="p-d">אדום קליל ועסיסי שמשתלב נהדר עם פסטה פטריות, עוף צלוי או פיצה.</p>
+      <dl class="facts">
+        <div><dt>זנים</dt><dd id="p-v">Pinot Noir, Gamay, Grenache</dd></div>
+        <div><dt>טמפ׳ הגשה</dt><dd id="p-s">12–14°C</dd></div>
+        <div><dt>פותחים</dt><dd id="p-o">15–20 דקות לפני ההגשה</dd></div>
+      </dl>
+      <div class="ourpick"><span class="lbl">הבחירה של Sip&amp;Tell</span><b id="p-p">Vitkin Pinot Noir · ישראל</b><span class="price" id="p-$" hidden></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER / CONTACT -->
+<section class="news" id="contact">
+  <div class="wrap reveal">
+    <h2>מוזגים יין, לא ספאם</h2>
+    <p>בקבוק טוב אחד בחודש וסדנאות חדשות לפני כולם. או פשוט תגידו שלום:</p>
+    <div class="say-hi">
+      <a class="btn wine" href="https://wa.me/972508784722" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg>וואטסאפ</a>
+      <a class="btn wine" href="tel:+972508784722"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>התקשרו</a>
+      <a class="btn wine" href="mailto:siptellwine@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>מייל</a>
+      <a class="btn wine" href="https://instagram.com/sip_tell" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>@sip_tell</a>
+    </div>
+    <form id="news" novalidate><label for="email" class="eyebrow" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">מייל</label><input id="email" type="email" placeholder="המייל שלכם" autocomplete="email" required><button class="btn wine" type="submit">הרשמה</button></form>
+    <p class="note" id="news-note" role="status" hidden></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><img src="../assets/a6080afbb6.png" alt="sip&amp;tell: sip. tell. repeat."></div>
+      <div><h4>מוזגים</h4><ul><li><a href="#workshops">סדנאות</a></li><li><a href="#holiday">מיוחדים לחגים</a></li><li><a href="#tours">סיורים</a></li></ul></div>
+      <div><h4>לומדים</h4><ul><li><a href="#finder">מצאו את הבקבוק שלכם</a></li><li><a href="#story">היינאית</a></li></ul></div>
+      <div><h4>דברו איתנו</h4><ul><li><a href="https://wa.me/972508784722" target="_blank" rel="noopener">וואטסאפ</a></li><li><a href="tel:+972508784722">התקשרו אלינו</a></li><li><a href="mailto:siptellwine@gmail.com">שלחו מייל</a></li><li><a href="https://instagram.com/sip_tell" target="_blank" rel="noopener">אינסטגרם @sip_tell</a></li></ul></div>
+    </div>
+    <div class="legal"><span>השירותים מיועדים לבני 18 ומעלה. שתו באחריות.</span><span>© 2026 sip&amp;tell</span></div>
+  </div>
+</footer>
+
+
+<dialog class="modal" id="info" aria-labelledby="info-title">
+  <button class="x" type="button" data-close aria-label="סגירה">×</button>
+  <p class="eyebrow" id="info-tag"></p>
+  <h3 id="info-title"></h3>
+  <p class="line" id="info-line"></p>
+  <ul id="info-list"></ul>
+  <p class="meta" id="info-meta"></p>
+  <div class="mbtns">
+    <button class="btn rose" type="button" id="info-book">בקשו שאחזור אליכם</button>
+    <a class="btn wine" id="info-wa" href="https://wa.me/972508784722" target="_blank" rel="noopener">וואטסאפ עכשיו</a>
+  </div>
+</dialog>
+
+<dialog class="modal" id="lead" aria-labelledby="lead-title">
+  <button class="x" type="button" data-close aria-label="סגירה">×</button>
+  <p class="eyebrow">בואו נתכנן</p>
+  <h3 id="lead-title">קבלו הצעת מחיר</h3>
+  <p class="line">השאירו פרטים, ואחזור אליכם עם רעיונות והצעת מחיר.</p>
+  <form id="lead-form" novalidate>
+    <div class="f"><label for="l-name">שם</label><input id="l-name" autocomplete="name" required></div>
+    <div class="f"><label for="l-phone">טלפון</label><input id="l-phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+    <div class="f full"><label for="l-what">מה מעניין אתכם</label>
+      <select id="l-what"><option>סדנה</option><option>לגימה ראשונה</option><option>לגימת פרימיום</option><option>דרכון יין</option><option>תוצרת הארץ</option><option>שעה שמחה</option><option>בועות לחצות</option><option>המרתף של סנטה</option><option>סיור יין: הרי יהודה</option><option>סיור יין: הגליל והגולן</option><option>סיור יין: מדבר הנגב</option><option>ייעוץ יין אישי</option></select></div>
+    <div class="f"><label for="l-size">גודל הקבוצה</label><input id="l-size" type="number" min="1" inputmode="numeric" placeholder="לדוגמה 20"></div>
+    <div class="f"><label for="l-date">תאריך מועדף</label><input id="l-date" type="date"></div>
+    <div class="f full"><label for="l-note">עוד משהו?</label><textarea id="l-note" rows="2" placeholder="אירוע, מקום, כשרות, שפה…"></textarea></div>
+    <p class="err full" id="lead-err" role="alert" hidden>הוסיפו שם וטלפון כדי שאוכל לחזור אליכם.</p>
+    <button class="btn rose full" type="submit">שליחת הפרטים בוואטסאפ</button>
+  </form>
+  <div class="now">מעדיפים לדבר עכשיו? <a href="https://wa.me/972508784722" target="_blank" rel="noopener">וואטסאפ</a> · <a href="tel:+972508784722">התקשרו</a></div>
+</dialog>
+
+
+<script>
+(function(){
+  var d=document.getElementById('drawer'),o=document.getElementById('open-menu'),c=document.getElementById('close-menu');
+  function set(v){d.hidden=!v;o.setAttribute('aria-expanded',String(v));document.body.style.overflow=v?'hidden':'';(v?c:o).focus();}
+  o.addEventListener('click',function(){set(true)});c.addEventListener('click',function(){set(false)});
+  d.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!d.hidden)set(false)});
+  var P={
+    dinner:['ארוחת ערב','טוב יותר ביחד','אדום קליל ועסיסי שמשתלב נהדר עם פסטה פטריות, עוף צלוי או פיצה.','Pinot Noir, Gamay, Grenache','12–14°C','15–20 דקות לפני ההגשה','Vitkin Pinot Noir · ישראל',''],
+    date:['דייט','אהבה מלגימה ראשונה','לבן ארומטי ומלא הבעה, עם ניחוחות פרחוניים ומרקם משיי. מושלם עם פסטה שמנתית, מנות בהשראה אסייתית או פשוט שיחה טובה.','Viognier, Gewürztraminer, Chenin Blanc','10–12°C','5–10 דקות לפני ההגשה','Paul Mas Mon Viognier · צרפת',''],
+    gift:['מתנה','מעבר לרגיל','מוותרים על הצפוי ומפתיעים עם אדום ייחודי מזן פחות מוכר: בקבוק עם אופי וסיפור ששווה לספר.','Bituni, Mencía, Blaufränkisch','12–16°C, תלוי בסגנון','15–30 דקות לפני ההגשה','Munitz Raanan Bituni · ישראל','כ־₪100'],
+    party:['מסיבה','פופ, בועות, עוד סיבוב','בועות רעננות ותוססות ששומרות על האנרגיה ומשתלבות בקלות עם נשנושים מלוחים, פינגר פוד וחגיגות ספונטניות.','Loureiro, Glera, Xarel·lo','6–8°C','רגע לפני ההגשה','Bruto de Portugal · פורטוגל','כ־₪72'],
+    red:['אדום','רואים אדום','אדום עשיר ומלא הבעה, עם פירות כהים בשלים, עשבי תיבול ים־תיכוניים ונגיעת תבלין. מושלם עם בשר על האש, פסטה ברוטב עגבניות או גבינות מיושנות.','Nero d\'Avola, Syrah, Primitivo','16–18°C','20–30 דקות לפני ההגשה','I Mori Nero d\'Avola, Sicily · איטליה',''],
+    white:['לבן','רענן ופריך','לבן פריך ומרענן עם חומציות חיה, הדרים ונגיעת מינרליות. מושלם עם פירות ים, סביצ׳ה, סלטים טריים או גבינת עיזים.','Albariño, Sauvignon Blanc, Riesling','8–10°C','רגע לפני ההגשה','Martín Códax Albariño, Rías Baixas · ספרד',''],
+    rose:['רוזה','חושבים ורוד','רוזה יבש, פירותי ומרענן עם ניחוחות עדינים של פירות יער אדומים. מושלם עם אוכל ים־תיכוני, חומוס, ירקות צלויים או אחר צהריים שמשי.','Grenache, Cinsault, Mourvèdre','8–10°C','רגע לפני ההגשה','Kerem Shvo Rosé · ישראל',''],
+    sparkling:['מבעבע','בועות, סתם כי בא','בועות אלגנטיות ומרעננות עם חומציות פריכה ופירותיות עדינה. מושלם עם סושי, מטוגנים או בלי שום סיבה מיוחדת.','Chenin Blanc, Chardonnay, Pinot Noir','6–9°C','רגע לפני ההגשה','Bouvet Ladubay Brut, Loire Valley · צרפת','']
+  };
+  var pick=document.getElementById('pick'),chips=document.querySelectorAll('[data-pick]');
+  chips.forEach(function(ch){ch.addEventListener('click',function(){
+    chips.forEach(function(x){x.setAttribute('aria-pressed',String(x===ch))});
+    var x=P[ch.dataset.pick],ids=['p-k','p-t','p-d','p-v','p-s','p-o','p-p'];
+    ids.forEach(function(id,i){document.getElementById(id).textContent=x[i];});
+    var pr=document.getElementById('p-$');pr.textContent=x[7];pr.hidden=!x[7];
+    pick.classList.remove('pop');void pick.offsetWidth;pick.classList.add('pop');});});
+  document.getElementById('news').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('news-note'),v=document.getElementById('email').value.trim();n.hidden=false;n.textContent=v?'לחיים! (ההרשמה עדיין לא מחוברת, כך שהמייל לא נשמר.)':'הוסיפו את המייל שלכם.';});
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:0,rootMargin:'0px 0px 15% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+<script>
+(function(){
+  var WA='https://wa.me/972508784722';
+  var D={
+    w1:['מתחילים כאן','לגימה ראשונה','יין טוב, חברה טובה, בלי סיבוכים.',['יינות קלילים ששווה להכיר','עובדות מצחיקות שתספרו בארוחה','התאמות לאוכל של כל יום ודייט יין מושלם']],
+    w2:['שדרוג','לגימת פרימיום','הלגימה הראשונה, מהמדף העליון.',['תפריט יינות פרימיום','טעימה מעמיקה יותר, עדיין בלי סנוביות','התאמות שמרגישות כמו ערב בחוץ']],
+    w3:['בחרו יעד','דרכון יין','בוחרים מדינה, ואנחנו מוזגים את הטיול.',['צרפת, איטליה, ארה״ב, ניו זילנד ועוד','היינות שמגדירים את האזור','הסיפור שמאחורי כל בקבוק']],
+    w4:['גאווה מקומית','תוצרת הארץ','מתוויות מוכרות ועד פנינים בוטיקיות נסתרות.',['היקבים המוכרים בישראל','בקבוקי בוטיק שלא תמצאו בכל מקום','סיפורים מסצנת היין המקומית']],
+    w5:['אחרי העבודה','שעה שמחה','היין זורם, הנשנושים מוכנים וכולם שמחים.',['רשימת יינות נבחרת להפי האוור','אוכל טוב שמתאים','מארחת ורגוע, בנוי לקבוצות']],
+    w6:['סילבסטר','בועות לחצות','מוזגים, מתאימים ופותחים בחצות.',['מבעבעים ששווים הרמת כוסית','התאמות לאוכל של מסיבה','פותחים ומוזגים כמו מקצוענים']],
+    w7:['כריסמס','המרתף של סנטה','היין שסנטה היה בוחר.',['תפריט היינות הכי חורפי שלנו','התאמות לארוחת החג','בקבוקים ששווים מתנה']],
+    't-judean':['כשעה מתל אביב','הרי יהודה','טרסות עתיקות, קרוב לבית.',['כרמים על המדרונות עם היסטוריה ארוכה','יקבים מוכרים ויקבי בוטיק משפחתיים','טיול היום הכי קל מהעיר'],'סיור יין: הרי יהודה'],
+    't-galilee':['כ־2–3 שעות מתל אביב','הגליל והגולן','גבהים קרירים, אדמה געשית ונופים גדולים.',['מהכרמים המוערכים ביותר בישראל','לבנים פריכים ואדומים אלגנטיים','מתאים ליום מלא או לסוף שבוע'],'סיור יין: הגליל והגולן'],
+    't-negev':['כשעתיים מתל אביב','מדבר הנגב','גפנים במדבר. כן, באמת.',['יקבים שצומחים במקום שאף אחד לא מצפה','נופי מדבר וערבים מלאי כוכבים','טיול יום שמרגיש כמו חופשה'],'סיור יין: מדבר הנגב']
+  };
+  var info=document.getElementById('info'),lead=document.getElementById('lead'),cur=null;
+  function open(d){ if(d.showModal){ d.showModal(); } else { d.setAttribute('open',''); } }
+  function close(d){ if(d.close) d.close(); else d.removeAttribute('open'); }
+  function showInfo(k){
+    var x=D[k]; if(!x) return; cur=x[4]||x[1];
+    var tour=k.indexOf('t-')===0;
+    document.getElementById('info-tag').textContent=(tour?'סיור יין · ':'סדנה · ')+x[0];
+    document.getElementById('info-title').textContent=x[1];
+    document.getElementById('info-line').textContent=x[2];
+    var ul=document.getElementById('info-list'); ul.innerHTML=''; x[3].forEach(function(s){var li=document.createElement('li');li.textContent=s;ul.appendChild(li);});
+    document.getElementById('info-meta').textContent=tour?'פרטי · יום קבוצתי · יום חברה':'קבוצות של 5–100 · משרד, אולם או בית · עברית או אנגלית · כשר לפי בקשה';
+    document.getElementById('info-wa').href=WA+'?text='+encodeURIComponent('היי טימי! אשמח לשמוע עוד על '+(tour?'הסיור ל'+x[1]:'הסדנה '+x[1])+'.');
+    open(info);
+  }
+  function showLead(what){
+    var sel=document.getElementById('l-what');
+    if(what){ for(var i=0;i<sel.options.length;i++){ if(sel.options[i].text===what){ sel.selectedIndex=i; } } }
+    document.getElementById('lead-err').hidden=true;
+    open(lead); setTimeout(function(){document.getElementById('l-name').focus();},50);
+  }
+  document.querySelectorAll('[data-info]').forEach(function(el){
+    el.addEventListener('click',function(){showInfo(el.dataset.info);});
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();showInfo(el.dataset.info);}});
+  });
+  document.querySelectorAll('[data-lead]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();var dr=document.getElementById('drawer');if(dr&&!dr.hidden){document.getElementById('close-menu').click();}showLead(el.dataset.lead);});});
+  document.getElementById('info-book').addEventListener('click',function(){close(info);showLead(cur);});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',function(){close(b.closest('dialog'));});});
+  [info,lead].forEach(function(d){d.addEventListener('click',function(e){if(e.target===d)close(d);});});
+  document.getElementById('lead-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var g=function(id){return document.getElementById(id).value.trim();};
+    if(!g('l-name')||!g('l-phone')){document.getElementById('lead-err').hidden=false;return;}
+    var msg='היי טימי! אשמח שתחזרי אליי.\nשם: '+g('l-name')+'\nטלפון: '+g('l-phone')+'\nמתעניין/ת ב: '+g('l-what')+(g('l-size')?'\nגודל הקבוצה: '+g('l-size'):'')+(g('l-date')?'\nתאריך: '+g('l-date'):'')+(g('l-note')?'\nהערות: '+g('l-note'):'');
+    var a=document.createElement('a');a.href=WA+'?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+  });
+})();
+</script>
+</body>
+</html>
