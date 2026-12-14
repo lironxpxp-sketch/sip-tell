@@ -283,7 +283,7 @@ footer{background:var(--wine);color:#F3DFE4;padding-block:56px 40px}
   .promo{scroll-snap-align:start}
   main > section{scroll-snap-align:start;min-height:calc(100svh - var(--hh));display:flex;flex-direction:column;justify-content:center}
   main > section > .wrap{width:100%}
-  main > .hero{scroll-snap-align:none;min-height:calc(100svh - var(--hh) - 36px)}
+  main > .hero{scroll-snap-align:none;min-height:calc(100svh - var(--hh) - var(--pb, 36px))}
   .promo a{line-height:20px;padding-block:8px}
   .hero .hero-grid{flex:1}
   main > .news{min-height:0}
@@ -533,6 +533,8 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
 @media (max-width:760px){.bar-right{gap:8px}.bar-right .lang{padding:6px 9px;font-size:12px}}
 
 @media (min-width:900px){.sec-head{justify-content:flex-start;align-items:center;gap:14px 40px}.sec-head p{margin:0;max-width:30em}}
+.hero .hero-sub{margin:18px 0 0}
+@media (min-width:900px){main > .hero{min-height:calc(100svh - var(--hh) - var(--pb, 36px));display:flex;flex-direction:column;justify-content:center}main > .hero > *{width:100%}}
 </style>
 </head>
 <body>
@@ -577,8 +579,8 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">סדנאות יין · סיורים · ייעוץ אישי</p>
       <h1 lang="en" dir="ltr"><span>Sip.</span><span>Tell.</span><span class="accent">Repeat.</span></h1>
+      <p class="eyebrow hero-sub">סדנאות יין · סיורים · ייעוץ אישי</p>
       <div class="btns"><a class="btn rose" href="#workshops" data-lead="סדנה">הזמינו סדנה</a><a class="btn ghost" href="#story">הכירו את היינאית</a></div>
     </div>
     <div class="hero-art">
@@ -875,5 +877,6 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
   });
 })();
 </script>
+<script>(function(){var b=document.querySelector('.promo');function f(){if(b)document.documentElement.style.setProperty('--pb',b.offsetHeight+'px')}f();addEventListener('resize',f);addEventListener('load',f)})();</script>
 </body>
 </html>
