@@ -816,7 +816,7 @@ h1,h2,h3,.drawer nav a{font-family:'Suez One', serif!important;text-transform:no
     ids.forEach(function(id,i){document.getElementById(id).textContent=x[i];});
     var pr=document.getElementById('p-$');pr.textContent=x[7];pr.hidden=!x[7];
     pick.classList.remove('pop');void pick.offsetWidth;pick.classList.add('pop');});});
-  document.getElementById('news').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('news-note'),v=document.getElementById('email').value.trim();n.hidden=false;n.textContent=v?'לחיים! (ההרשמה עדיין לא מחוברת, כך שהמייל לא נשמר.)':'הוסיפו את המייל שלכם.';});
+  document.getElementById('news').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('news-note'),f=document.getElementById('email'),v=f.value.trim();n.hidden=false;if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){n.textContent='הוסיפו כתובת מייל תקינה.';return;}var b=this.querySelector('button');b.disabled=true;n.textContent='רושמים אתכם…';fetch('https://docs.google.com/forms/d/e/1FAIpQLSeyHUyqUT847st9a5fHMynw6fFhcVL--m6OUvLiInzhC5KG5w/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.420831379':v})}).then(function(){n.textContent='לחיים! נרשמתם לרשימה.';f.value='';}).catch(function(){n.textContent='משהו השתבש. נסו שוב, או פשוט שלחו לנו וואטסאפ.';}).finally(function(){b.disabled=false;});});
   var els=document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
   var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:0,rootMargin:'0px 0px 15% 0px'});

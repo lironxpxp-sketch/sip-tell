@@ -786,7 +786,7 @@ html{font-synthesis:none}
     ids.forEach(function(id,i){document.getElementById(id).textContent=x[i];});
     var pr=document.getElementById('p-$');pr.textContent=x[7];pr.hidden=!x[7];
     pick.classList.remove('pop');void pick.offsetWidth;pick.classList.add('pop');});});
-  document.getElementById('news').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('news-note'),v=document.getElementById('email').value.trim();n.hidden=false;n.textContent=v?'Cheers! (Draft site: signup is not connected yet, so nothing was saved.)':'Please add your email.';});
+  document.getElementById('news').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('news-note'),f=document.getElementById('email'),v=f.value.trim();n.hidden=false;if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){n.textContent='Please add a valid email.';return;}var b=this.querySelector('button');b.disabled=true;n.textContent='Signing you up…';fetch('https://docs.google.com/forms/d/e/1FAIpQLSeyHUyqUT847st9a5fHMynw6fFhcVL--m6OUvLiInzhC5KG5w/formResponse',{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.420831379':v})}).then(function(){n.textContent='Cheers! You’re on the list.';f.value='';}).catch(function(){n.textContent='Something went wrong. Please try again, or just WhatsApp us.';}).finally(function(){b.disabled=false;});});
   var els=document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
   var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:0,rootMargin:'0px 0px 15% 0px'});
