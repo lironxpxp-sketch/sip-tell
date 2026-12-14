@@ -11,15 +11,9 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="sip&amp;tell">
 <meta property="og:description" content="Wine workshops, tours and personal wine advice.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:wght@400;500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
 <style>
 @font-face{font-family:'Shrikhand';font-weight:400;font-display:swap;src:url(assets/ff902d88f0.woff2) format('woff2')}
-@font-face{font-family:'Fraunces';font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/e75e106b9d.woff2) format('woff2')}
 /* fonts embedded so the page looks the same everywhere */
-@font-face{font-family:'Libre Caslon Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(assets/030075d6bb.woff2) format('woff2')}
-@font-face{font-family:'Libre Caslon Condensed';font-style:italic;font-weight:500;font-display:swap;src:url(assets/2f2ddf177d.woff2) format('woff2')}
-@font-face{font-family:'Libre Caslon Condensed';font-style:italic;font-weight:400;font-display:swap;src:url(assets/11fba9a34e.woff2) format('woff2')}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:400;font-display:swap;src:url(assets/7cf8a1c146.woff2) format('woff2')}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:500;font-display:swap;src:url(assets/4a162522c1.woff2) format('woff2')}
 @font-face{font-family:'DM Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fc31558149.woff2) format('woff2')}
@@ -27,7 +21,7 @@
 :root{
   --wine:#651C32; --wine-deep:#3D0B22; --cream:#FEF6EE; --paper:#F9EFE8;
   --rose:#CF355B; --sky:#ABD2EB; --cobalt:#3A7BC8; --butter:#F0E87B; --sage:#B6CFD0; --olive:#6A8248; --tomato:#E2503B; --brick:#AD2724;
-  --display:'Libre Caslon Condensed', 'Times New Roman', Georgia, serif;
+  --display:'Shrikhand', Georgia, serif;
   --text:'DM Sans', 'Segoe UI', system-ui, sans-serif;
   --hh:64px;
   color-scheme: light;
@@ -309,7 +303,7 @@ footer{background:var(--wine);color:#F3DFE4;padding-block:56px 40px}
 }
 
 /* v4: rounder hero title, medium hero photo, contact buttons */
-.hero h1{font-family:'Fraunces', Georgia, serif;font-weight:700;font-variation-settings:'SOFT' 100,'WONK' 0,'opsz' 144;text-transform:none;letter-spacing:-1px;line-height:.98}
+.hero h1{font-family:'Shrikhand', Georgia, serif;font-weight:700;font-variation-settings:'SOFT' 100,'WONK' 0,'opsz' 144;text-transform:none;letter-spacing:-1px;line-height:.98}
 .hero-art{max-width:min(430px, 56svh)}
 .hero-art .sprig{width:110px}
 .say-hi{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:18px}
@@ -503,6 +497,10 @@ h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!impor
 .bar-right .lang{font:700 13px/1 var(--text);text-decoration:none;color:var(--cream);border:1.5px solid rgba(254,246,238,.55);border-radius:999px;padding:7px 11px;white-space:nowrap}
 .bar-right .lang:hover{color:var(--butter);border-color:var(--butter)}
 @media (max-width:760px){.bar-right{gap:8px}.bar-right .lang{padding:6px 9px;font-size:12px}}
+
+@media (min-width:900px){.sec-head{justify-content:flex-start;align-items:center;gap:14px 40px}.sec-head p{margin:0;max-width:30em}}
+html{font-synthesis:none}
+.polaroid .cap{font-style:normal}
 </style>
 </head>
 <body>
@@ -553,15 +551,12 @@ h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!impor
       <div class="btns"><a class="btn rose" href="#workshops" data-lead="Workshop">Book a workshop</a><a class="btn ghost" href="#story">Meet the winemaker</a></div>
     </div>
     <div class="hero-art">
-      <svg class="sprig s1" aria-hidden="true"><use href="#sprig"/></svg>
-      <svg class="sprig s2" aria-hidden="true"><use href="#sprig"/></svg>
+      
+      
       <div class="frame"><img src="assets/8b9649144a.jpg" alt="The winemaker working the vines at harvest" style="object-position:50% 32%"></div>
     </div>
   </div>
-  <div class="strip" aria-hidden="true"><div>
-    <span>7 harvests</span><span>7 countries</span><span>No snobbery</span><span>Kosher on request</span><span>Hebrew &amp; English</span><span>Teams &amp; parties</span>
-    <span>7 harvests</span><span>7 countries</span><span>No snobbery</span><span>Kosher on request</span><span>Hebrew &amp; English</span><span>Teams &amp; parties</span>
-  </div></div>
+  
 </section>
 
 <!-- WHERE TO START -->
@@ -644,8 +639,8 @@ h1,h2,h3{font-family:'Shrikhand', Georgia, serif!important;font-weight:400!impor
 
 <!-- WINEMAKER -->
 <section class="sec maker" id="story">
-  <svg class="sprig m1" aria-hidden="true"><use href="#sprig"/></svg>
-  <svg class="sprig m2" aria-hidden="true"><use href="#sprig"/></svg>
+  
+  
   <div class="wrap maker-grid">
     <div class="reveal">
       <span class="pill">Meet the winemaker</span>
